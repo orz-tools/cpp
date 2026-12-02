@@ -4,6 +4,12 @@ import {
   EditedCharacter,
   cellState,
   elite2LevelBuckets,
+  gainDateText,
+  gainTimeFromDate,
+  parseTrustText,
+  setGainTime,
+  setTrust,
+  trustText,
   levelMaxed,
   levelToRail,
   maxSkillLevel,
@@ -286,5 +292,63 @@ describe('elite2LevelBuckets', () => {
     expect(elite2LevelBuckets(six, null)).toEqual([])
     expect(elite2LevelBuckets(six, undefined)).toEqual([])
     expect(elite2LevelBuckets(three, shares)).toEqual([])
+  })
+})
+
+describe('trust and the time obtained', () => {
+  const at = (y: number, m: number, d: number, h = 0, min = 0, sec = 0) =>
+    new Date(y, m - 1, d, h, min, sec).getTime() / 1000
+  const today = new Date(2026, 11, 2, 10, 0)
+
+  it('reads the trust box', () => {
+    expect(parseTrustText('')).toBeNull()
+    expect(parseTrustText('  ')).toBeNull()
+    expect(parseTrustText('200')).toBe(200)
+    expect(parseTrustText(' 0 ')).toBe(0)
+    expect(parseTrustText('250')).toBe(200)
+    expect(parseTrustText('abc')).toBeUndefined()
+    expect(parseTrustText('1.5')).toBeUndefined()
+    expect(parseTrustText('-3')).toBeUndefined()
+  })
+
+  it('writes trust as a percent, and a dash while unknown', () => {
+    expect(trustText(200)).toBe('200%')
+    expect(trustText(0)).toBe('0%')
+    expect(trustText(undefined)).toBe('—')
+    expect(trustText(NaN)).toBe('—')
+  })
+
+  it('shows the time obtained as the local date', () => {
+    expect(gainDateText(at(2022, 9, 15, 23, 32))).toBe('2022-09-15')
+    expect(gainDateText(at(2022, 9, 15, 0, 0))).toBe('2022-09-15')
+    expect(gainDateText(undefined)).toBe('')
+  })
+
+  it('moves the time obtained to another day, keeping its time of day', () => {
+    expect(gainTimeFromDate('2023-01-02', at(2022, 9, 15, 23, 32, 16), today)).toBe(at(2023, 1, 2, 23, 32, 16))
+  })
+
+  it('takes 00:00 of the day when there was no time obtained', () => {
+    expect(gainTimeFromDate('2023-01-02', undefined, today)).toBe(at(2023, 1, 2))
+  })
+
+  it('forgets the time obtained for an empty box', () => {
+    expect(gainTimeFromDate('', at(2022, 9, 15), today)).toBeNull()
+  })
+
+  it('writes nothing for a date that is malformed or out of range', () => {
+    for (const text of ['2018-12-31', '0202-05-01', '2026-12-03', '2023-02-30', '2023-1-2', 'x']) {
+      expect(gainTimeFromDate(text, undefined, today)).toBeUndefined()
+    }
+    expect(gainTimeFromDate('2019-01-01', undefined, today)).toBe(at(2019, 1, 1))
+    expect(gainTimeFromDate('2026-12-02', undefined, today)).toBe(at(2026, 12, 2))
+  })
+
+  it('forgets either with null, and sets either otherwise', () => {
+    const s = status({ favorPercent: 100, gainTime: 1 })
+    expect(produce(s, (d) => setTrust(d, null))).not.toHaveProperty('favorPercent')
+    expect(produce(s, (d) => setGainTime(d, null))).not.toHaveProperty('gainTime')
+    expect(produce(s, (d) => setTrust(d, 150)).favorPercent).toBe(150)
+    expect(produce(s, (d) => setGainTime(d, 1663255936)).gainTime).toBe(1663255936)
   })
 })

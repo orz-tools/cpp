@@ -37,7 +37,7 @@ import {
 import { EnemyLevel, MissionCatalog, MissionModule, MissionStageInfo } from './moduleMissions'
 import { recruitTagsOf } from './recruit'
 import { SkinCatalog, buildSkinCatalog } from './skins'
-import { editableUniEquips } from './statusEdit'
+import { editableUniEquips, gainDateText } from './statusEdit'
 import { HeyboxSurveySource, SurveySource, YituliuSurveySource, toTierShares } from './survey'
 import { TrainingCost } from './trainingCost'
 import {
@@ -355,6 +355,20 @@ export class ArknightsAdapter implements IGameAdapter<Arknights> {
       QNumber,
       ({ status }) => (status.potentialRank || 0) + 1,
     ).withOptions(potentialOptions)
+    // Only the current status has these; a goal twin would only mirror it
+    aa.addField(
+      'current.trust',
+      lpstr(() => gt.pgettext('query field', '信赖')),
+      QNumber,
+      ({ current }) => current.favorPercent ?? NaN,
+    ).addAlias('trust')
+    // A date string rather than seconds: 「是」 and 「开头是」 in the query editor then compare days and months
+    aa.addField(
+      'current.gainDate',
+      lpstr(() => gt.pgettext('query field', '获得时间')),
+      QString,
+      ({ current }) => gainDateText(current.gainTime),
+    ).addAlias('gainDate')
 
     const hss = new HeyboxSurveySource(this.dataManager)
     const yss = new YituliuSurveySource(this.dataManager)
