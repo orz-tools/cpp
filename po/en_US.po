@@ -1711,19 +1711,19 @@ msgid "%s$cond后升级为"
 msgstr "Upgrades at %s$cond"
 
 #. hover text of a base skill: its name and text
-#: src/components/arknights/extraFields.tsx:264
+#: src/components/arknights/extraFields.tsx:265
 msgctxt "arknights base skill"
 msgid "%s$name：%s$text"
 msgstr "%s$name: %s$text"
 
 #: src/components/arknights/BaseSkillSection.tsx:223
-#: src/components/arknights/extraFields.tsx:253
+#: src/components/arknights/extraFields.tsx:254
 msgctxt "arknights base skill"
 msgid "原文没有加载出来"
 msgstr "Couldn't load the text"
 
 #. %s: base skill name
-#: src/components/arknights/extraFields.tsx:276
+#: src/components/arknights/extraFields.tsx:277
 msgctxt "arknights base skill"
 msgid "在档案里看 %s"
 msgstr "Show %s in the dossier"
@@ -1739,13 +1739,13 @@ msgid "已解锁"
 msgstr "Unlocked"
 
 #: src/components/arknights/BaseSkillSection.tsx:284
-#: src/components/arknights/extraFields.tsx:289
+#: src/components/arknights/extraFields.tsx:290
 msgctxt "arknights base skill"
 msgid "未持有"
 msgstr "Not owned"
 
 #: src/components/arknights/BaseSkillSection.tsx:230
-#: src/components/arknights/extraFields.tsx:260
+#: src/components/arknights/extraFields.tsx:261
 msgctxt "arknights base skill"
 msgid "没有这条技能的原文"
 msgstr "No text for this skill"
@@ -2229,62 +2229,62 @@ msgctxt "arknights base skill word"
 msgid "赤金"
 msgstr "Gold"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:935
+#: src/pkg/cpp-arknights/GameAdapter.ts:949
 msgctxt "arknights inventory page"
 msgid "养成材料"
 msgstr "Growth Materials"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1402
+#: src/pkg/cpp-arknights/GameAdapter.ts:1416
 msgctxt "arknights item category"
 msgid "其他"
 msgstr "Other"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1399
+#: src/pkg/cpp-arknights/GameAdapter.ts:1413
 msgctxt "arknights item category"
 msgid "双芯片"
 msgstr "Dualchips"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1398
+#: src/pkg/cpp-arknights/GameAdapter.ts:1412
 msgctxt "arknights item category"
 msgid "技能、模组和胶水"
 msgstr "Skill, Module & Catalysts"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1397
+#: src/pkg/cpp-arknights/GameAdapter.ts:1411
 msgctxt "arknights item category"
 msgid "灰材料"
 msgstr "T1 Materials"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1394
+#: src/pkg/cpp-arknights/GameAdapter.ts:1408
 msgctxt "arknights item category"
 msgid "紫材料"
 msgstr "T4 Materials"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1396
+#: src/pkg/cpp-arknights/GameAdapter.ts:1410
 msgctxt "arknights item category"
 msgid "绿材料"
 msgstr "T2 Materials"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1401
+#: src/pkg/cpp-arknights/GameAdapter.ts:1415
 msgctxt "arknights item category"
 msgid "芯片"
 msgstr "Chips"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1400
+#: src/pkg/cpp-arknights/GameAdapter.ts:1414
 msgctxt "arknights item category"
 msgid "芯片组"
 msgstr "Chip Packs"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1395
+#: src/pkg/cpp-arknights/GameAdapter.ts:1409
 msgctxt "arknights item category"
 msgid "蓝材料"
 msgstr "T3 Materials"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1393
+#: src/pkg/cpp-arknights/GameAdapter.ts:1407
 msgctxt "arknights item category"
 msgid "金材料"
 msgstr "T5 Materials"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1392
+#: src/pkg/cpp-arknights/GameAdapter.ts:1406
 msgctxt "arknights item category"
 msgid "钱和经验"
 msgstr "LMD & EXP"
@@ -2329,7 +2329,7 @@ msgctxt "arknights maa step"
 msgid "等待识别完成"
 msgstr "Wait for completion"
 
-#: src/pkg/cpp-arknights/types.ts:69
+#: src/pkg/cpp-arknights/types.ts:73
 msgctxt "arknights option"
 msgid "不从绿材料合成蓝材料"
 msgstr "Do Not Use T2 Materials for Synthesizing T3 Materials"
@@ -2340,42 +2340,42 @@ msgctxt "arknights option"
 msgid "显示潜能"
 msgstr "Show Potential"
 
-#: src/pkg/cpp-arknights/types.ts:99
+#: src/pkg/cpp-arknights/types.ts:103
 msgctxt "arknights profession"
 msgid "先锋"
 msgstr "Vanguard"
 
-#: src/pkg/cpp-arknights/types.ts:104
+#: src/pkg/cpp-arknights/types.ts:108
 msgctxt "arknights profession"
 msgid "医疗"
 msgstr "Medic"
 
-#: src/pkg/cpp-arknights/types.ts:103
+#: src/pkg/cpp-arknights/types.ts:107
 msgctxt "arknights profession"
 msgid "术师"
 msgstr "Caster"
 
-#: src/pkg/cpp-arknights/types.ts:106
+#: src/pkg/cpp-arknights/types.ts:110
 msgctxt "arknights profession"
 msgid "特种"
 msgstr "Specialist"
 
-#: src/pkg/cpp-arknights/types.ts:102
+#: src/pkg/cpp-arknights/types.ts:106
 msgctxt "arknights profession"
 msgid "狙击"
 msgstr "Sniper"
 
-#: src/pkg/cpp-arknights/types.ts:105
+#: src/pkg/cpp-arknights/types.ts:109
 msgctxt "arknights profession"
 msgid "辅助"
 msgstr "Supporter"
 
-#: src/pkg/cpp-arknights/types.ts:100
+#: src/pkg/cpp-arknights/types.ts:104
 msgctxt "arknights profession"
 msgid "近卫"
 msgstr "Guard"
 
-#: src/pkg/cpp-arknights/types.ts:101
+#: src/pkg/cpp-arknights/types.ts:105
 msgctxt "arknights profession"
 msgid "重装"
 msgstr "Defender"
@@ -2444,32 +2444,32 @@ msgctxt "arknights skill trigger"
 msgid "被动"
 msgstr "Passive"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1205
+#: src/pkg/cpp-arknights/GameAdapter.ts:1219
 msgctxt "arknights stage category"
 msgid "主线"
 msgstr "Main Story"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1210
+#: src/pkg/cpp-arknights/GameAdapter.ts:1224
 msgctxt "arknights stage category"
 msgid "其他"
 msgstr "Other"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1207
+#: src/pkg/cpp-arknights/GameAdapter.ts:1221
 msgctxt "arknights stage category"
 msgid "别传"
 msgstr "Side Stories"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1208
+#: src/pkg/cpp-arknights/GameAdapter.ts:1222
 msgctxt "arknights stage category"
 msgid "插曲"
 msgstr "Intermezzi"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1206
+#: src/pkg/cpp-arknights/GameAdapter.ts:1220
 msgctxt "arknights stage category"
 msgid "活动"
 msgstr "Events"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1209
+#: src/pkg/cpp-arknights/GameAdapter.ts:1223
 msgctxt "arknights stage category"
 msgid "资源收集"
 msgstr "Supplies"
@@ -2489,17 +2489,17 @@ msgctxt "arknights stage category short"
 msgid "资源"
 msgstr "Resources"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1311
+#: src/pkg/cpp-arknights/GameAdapter.ts:1325
 msgctxt "arknights stage difficulty"
 msgid "剧情"
 msgstr "Easy "
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1309
+#: src/pkg/cpp-arknights/GameAdapter.ts:1323
 msgctxt "arknights stage difficulty"
 msgid "标准"
 msgstr "Standard "
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1310
+#: src/pkg/cpp-arknights/GameAdapter.ts:1324
 msgctxt "arknights stage difficulty"
 msgid "磨难"
 msgstr "Tough "
@@ -2584,6 +2584,11 @@ msgctxt "arknights status editor"
 msgid "专精 %d"
 msgstr "M%d"
 
+#: src/components/arknights/statusEditor/TrustSection.tsx:49
+msgctxt "arknights status editor"
+msgid "信赖"
+msgstr "Trust"
+
 #: src/components/arknights/statusEditor/Detail.tsx:220
 msgctxt "arknights status editor"
 msgid "初始技力"
@@ -2614,7 +2619,7 @@ msgctxt "arknights status editor"
 msgid "已有"
 msgstr "Reached"
 
-#: src/components/arknights/statusEditor/CharacterStatusEditor.tsx:77
+#: src/components/arknights/statusEditor/CharacterStatusEditor.tsx:79
 msgctxt "arknights status editor"
 msgid "已经练满了"
 msgstr "Already fully trained"
@@ -2630,7 +2635,7 @@ msgctxt "arknights status editor"
 msgid "当前 %s"
 msgstr "Current %s"
 
-#: src/components/arknights/statusEditor/CharacterStatusEditor.tsx:75
+#: src/components/arknights/statusEditor/CharacterStatusEditor.tsx:77
 msgctxt "arknights status editor"
 msgid "打开「持有」后设置练度"
 msgstr "Turn on Own to set the training"
@@ -2742,6 +2747,11 @@ msgctxt "arknights status editor"
 msgid "统计"
 msgstr "Stats"
 
+#: src/components/arknights/statusEditor/TrustSection.tsx:94
+msgctxt "arknights status editor"
+msgid "获得时间"
+msgstr "Date obtained"
+
 #: src/components/arknights/statusEditor/SurveyStat.tsx:20
 msgctxt "arknights status editor"
 msgid "解锁者中的占比"
@@ -2806,6 +2816,11 @@ msgctxt "arknights status editor"
 msgid "降一级"
 msgstr "Level down"
 
+#: src/components/arknights/statusEditor/TrustSection.tsx:19
+msgctxt "arknights status group"
+msgid "信赖与获得时间"
+msgstr "Trust and date obtained"
+
 #: src/components/arknights/statusEditor/SkillSection.tsx:43
 msgctxt "arknights status group"
 msgid "技能"
@@ -2832,88 +2847,88 @@ msgid "精零"
 msgstr "E0"
 
 #. %d$number: skill number, %s$name: skill name
-#: src/pkg/cpp-arknights/UserDataAdapter.ts:284
+#: src/pkg/cpp-arknights/UserDataAdapter.ts:290
 msgctxt "arknights task"
 msgid "%d$number 技能专一: %s$name"
 msgstr "Skill %d$number M1: %s$name"
 
 #. %d$number: skill number, %s$name: skill name
-#: src/pkg/cpp-arknights/UserDataAdapter.ts:292
+#: src/pkg/cpp-arknights/UserDataAdapter.ts:298
 msgctxt "arknights task"
 msgid "%d$number 技能专三: %s$name"
 msgstr "Skill %d$number M3: %s$name"
 
 #. %d$number: skill number, %s$name: skill name
-#: src/pkg/cpp-arknights/UserDataAdapter.ts:288
+#: src/pkg/cpp-arknights/UserDataAdapter.ts:294
 msgctxt "arknights task"
 msgid "%d$number 技能专二: %s$name"
 msgstr "Skill %d$number M2: %s$name"
 
 #. %s$code: module code, %s$name: module name
-#: src/pkg/cpp-arknights/UserDataAdapter.ts:303
+#: src/pkg/cpp-arknights/UserDataAdapter.ts:309
 msgctxt "arknights task"
 msgid "%s$code 模组 1 级: %s$name"
 msgstr "Module-%s$code L1: %s$name"
 
 #. %s$code: module code, %s$name: module name
-#: src/pkg/cpp-arknights/UserDataAdapter.ts:307
+#: src/pkg/cpp-arknights/UserDataAdapter.ts:313
 msgctxt "arknights task"
 msgid "%s$code 模组 2 级: %s$name"
 msgstr "Module-%s$code L2: %s$name"
 
 #. %s$code: module code, %s$name: module name
-#: src/pkg/cpp-arknights/UserDataAdapter.ts:311
+#: src/pkg/cpp-arknights/UserDataAdapter.ts:317
 msgctxt "arknights task"
 msgid "%s$code 模组 3 级: %s$name"
 msgstr "Module-%s$code L3: %s$name"
 
 #. %d: number
 #: src/components/arknights/SpecialOperatorSection.tsx:59
-#: src/pkg/cpp-arknights/UserDataAdapter.ts:264
+#: src/pkg/cpp-arknights/UserDataAdapter.ts:270
 msgctxt "arknights task"
 msgid "技能 %d 级"
 msgstr "Skill Level %d"
 
-#: src/pkg/cpp-arknights/UserDataAdapter.ts:262
+#: src/pkg/cpp-arknights/UserDataAdapter.ts:268
 msgctxt "arknights task"
 msgid "招募"
 msgstr "Recruit"
 
-#: src/pkg/cpp-arknights/UserDataAdapter.ts:270
+#: src/pkg/cpp-arknights/UserDataAdapter.ts:276
 msgctxt "arknights task"
 msgid "精一"
 msgstr "Promote to Elite 1"
 
 #. %d$from: from, %d$to: to
-#: src/pkg/cpp-arknights/UserDataAdapter.ts:276
+#: src/pkg/cpp-arknights/UserDataAdapter.ts:282
 msgctxt "arknights task"
 msgid "精一等级 %d$from -> %d$to"
 msgstr "E1 Level %d$from -> %d$to"
 
-#: src/pkg/cpp-arknights/UserDataAdapter.ts:271
+#: src/pkg/cpp-arknights/UserDataAdapter.ts:277
 msgctxt "arknights task"
 msgid "精二"
 msgstr "Promote to Elite 2"
 
 #. %d$from: from, %d$to: to
-#: src/pkg/cpp-arknights/UserDataAdapter.ts:277
+#: src/pkg/cpp-arknights/UserDataAdapter.ts:283
 msgctxt "arknights task"
 msgid "精二等级 %d$from -> %d$to"
 msgstr "E2 Level %d$from -> %d$to"
 
-#: src/pkg/cpp-arknights/UserDataAdapter.ts:269
+#: src/pkg/cpp-arknights/UserDataAdapter.ts:275
 msgctxt "arknights task"
 msgid "精零"
 msgstr "Promote to Non-Elite"
 
 #. %d$from: from, %d$to: to
-#: src/pkg/cpp-arknights/UserDataAdapter.ts:275
+#: src/pkg/cpp-arknights/UserDataAdapter.ts:281
 msgctxt "arknights task"
 msgid "精零等级 %d$from -> %d$to"
 msgstr "Non-Elite Level %d$from -> %d$to"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1191
-#: src/pkg/cpp-arknights/GameAdapter.ts:1194
+#: src/pkg/cpp-arknights/GameAdapter.ts:1205
+#: src/pkg/cpp-arknights/GameAdapter.ts:1208
 msgctxt "arknights zone"
 msgid "芯片搜索"
 msgstr "Chip Search"
@@ -4246,42 +4261,42 @@ msgctxt "plan action"
 msgid "清空计划：培养目标改回当前状态"
 msgstr "Clear the plan: the target goes back to the current status"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:633
+#: src/pkg/cpp-arknights/GameAdapter.ts:647
 msgctxt "predefined query"
 msgid "一图流 技能专三率"
 msgstr "yituliu: skill M3 rate"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:657
+#: src/pkg/cpp-arknights/GameAdapter.ts:671
 msgctxt "predefined query"
 msgid "一图流 技能专三率（全部）"
 msgstr "yituliu: skill M3 rate (all)"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:798
+#: src/pkg/cpp-arknights/GameAdapter.ts:812
 msgctxt "predefined query"
 msgid "一图流 模组解锁率"
 msgstr "yituliu: module unlock rate"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:816
+#: src/pkg/cpp-arknights/GameAdapter.ts:830
 msgctxt "predefined query"
 msgid "一图流 模组解锁率（全部）"
 msgstr "yituliu: module unlock rate (all)"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:701
+#: src/pkg/cpp-arknights/GameAdapter.ts:715
 msgctxt "predefined query"
 msgid "一图流 精二率"
 msgstr "yituliu: E2 rate"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:724
+#: src/pkg/cpp-arknights/GameAdapter.ts:738
 msgctxt "predefined query"
 msgid "一图流 精二率（全部）"
 msgstr "yituliu: E2 rate (all)"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:859
+#: src/pkg/cpp-arknights/GameAdapter.ts:873
 msgctxt "predefined query"
 msgid "专三价值"
 msgstr "Mastery 3 value"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:884
+#: src/pkg/cpp-arknights/GameAdapter.ts:898
 msgctxt "predefined query"
 msgid "专三价值（全部）"
 msgstr "Mastery 3 value (all)"
@@ -4296,37 +4311,37 @@ msgctxt "predefined query"
 msgid "基建技能（已持有）"
 msgstr "Base skills (owned)"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:667
+#: src/pkg/cpp-arknights/GameAdapter.ts:681
 msgctxt "predefined query"
 msgid "小黑盒 技能专三率"
 msgstr "Heybox: skill M3 rate"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:691
+#: src/pkg/cpp-arknights/GameAdapter.ts:705
 msgctxt "predefined query"
 msgid "小黑盒 技能专三率（全部）"
 msgstr "Heybox: skill M3 rate (all)"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:765
+#: src/pkg/cpp-arknights/GameAdapter.ts:779
 msgctxt "predefined query"
 msgid "小黑盒 精二 90 级率"
 msgstr "Heybox: E2 Lv 90 rate"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:789
+#: src/pkg/cpp-arknights/GameAdapter.ts:803
 msgctxt "predefined query"
 msgid "小黑盒 精二 90 级率（全部）"
 msgstr "Heybox: E2 Lv 90 rate (all)"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:733
+#: src/pkg/cpp-arknights/GameAdapter.ts:747
 msgctxt "predefined query"
 msgid "小黑盒 精二率"
 msgstr "Heybox: E2 rate"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:756
+#: src/pkg/cpp-arknights/GameAdapter.ts:770
 msgctxt "predefined query"
 msgid "小黑盒 精二率（全部）"
 msgstr "Heybox: E2 rate (all)"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:894
+#: src/pkg/cpp-arknights/GameAdapter.ts:908
 msgctxt "predefined query"
 msgid "已投入"
 msgstr "Invested"
@@ -4336,12 +4351,12 @@ msgctxt "predefined query"
 msgid "未解锁的基建技能"
 msgstr "Locked base skills"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:826
+#: src/pkg/cpp-arknights/GameAdapter.ts:840
 msgctxt "predefined query"
 msgid "精二直升价值"
 msgstr "E2 voucher value"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:850
+#: src/pkg/cpp-arknights/GameAdapter.ts:864
 msgctxt "predefined query"
 msgid "精二直升价值（全部）"
 msgstr "E2 voucher value (all)"
@@ -4720,32 +4735,32 @@ msgctxt "query field"
 msgid "%s（目标）"
 msgstr "%s (goal)"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:434
+#: src/pkg/cpp-arknights/GameAdapter.ts:448
 msgctxt "query field"
 msgid "一图流练度统计 技能专三率"
 msgstr "yituliu survey: skill M3 rate"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:512
+#: src/pkg/cpp-arknights/GameAdapter.ts:526
 msgctxt "query field"
 msgid "一图流练度统计 模组三级率"
 msgstr "yituliu survey: module Lv. 3 rate"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:502
+#: src/pkg/cpp-arknights/GameAdapter.ts:516
 msgctxt "query field"
 msgid "一图流练度统计 模组解锁率"
 msgstr "yituliu survey: module unlock rate"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:364
+#: src/pkg/cpp-arknights/GameAdapter.ts:378
 msgctxt "query field"
 msgid "一图流练度统计 精二率"
 msgstr "yituliu survey: E2 rate"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:464
+#: src/pkg/cpp-arknights/GameAdapter.ts:478
 msgctxt "query field"
 msgid "专三价值"
 msgstr "Mastery 3 value"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:425
+#: src/pkg/cpp-arknights/GameAdapter.ts:439
 msgctxt "query field"
 msgid "专精等级"
 msgstr "Mastery"
@@ -4760,6 +4775,11 @@ msgctxt "query field"
 msgid "代号"
 msgstr "Name"
 
+#: src/pkg/cpp-arknights/GameAdapter.ts:361
+msgctxt "query field"
+msgid "信赖"
+msgstr "Trust"
+
 #: src/pkg/cpp-arknights/GameAdapter.ts:323
 msgctxt "query field"
 msgid "公招词条"
@@ -4770,17 +4790,17 @@ msgctxt "query field"
 msgid "内部代号"
 msgstr "Internal ID"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:449
+#: src/pkg/cpp-arknights/GameAdapter.ts:463
 msgctxt "query field"
 msgid "小黑盒干员统计 技能专三率"
 msgstr "Heybox survey: skill M3 rate"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:382
+#: src/pkg/cpp-arknights/GameAdapter.ts:396
 msgctxt "query field"
 msgid "小黑盒干员统计 精二 90 级率"
 msgstr "Heybox survey: E2 Lv 90 rate"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:373
+#: src/pkg/cpp-arknights/GameAdapter.ts:387
 msgctxt "query field"
 msgid "小黑盒干员统计 精二率"
 msgstr "Heybox survey: E2 rate"
@@ -4790,33 +4810,33 @@ msgctxt "query field"
 msgid "已全面养成"
 msgstr "Fully trained"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:576
+#: src/pkg/cpp-arknights/GameAdapter.ts:590
 msgctxt "query field"
 msgid "已升级"
 msgstr "Upgraded"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:403
+#: src/pkg/cpp-arknights/GameAdapter.ts:417
 msgctxt "query field"
 msgid "已投入"
 msgstr "Invested"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:569
+#: src/pkg/cpp-arknights/GameAdapter.ts:583
 msgctxt "query field"
 msgid "已解锁"
 msgstr "Unlocked"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:538
+#: src/pkg/cpp-arknights/GameAdapter.ts:552
 msgctxt "query field"
 msgid "房间"
 msgstr "Room"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:544
+#: src/pkg/cpp-arknights/GameAdapter.ts:558
 msgctxt "query field"
 msgid "房间顺序"
 msgstr "Room order"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:418
-#: src/pkg/cpp-arknights/GameAdapter.ts:532
+#: src/pkg/cpp-arknights/GameAdapter.ts:432
+#: src/pkg/cpp-arknights/GameAdapter.ts:546
 msgctxt "query field"
 msgid "技能名"
 msgstr "Skill name"
@@ -4831,7 +4851,7 @@ msgctxt "query field"
 msgid "持有"
 msgstr "Owned"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:551
+#: src/pkg/cpp-arknights/GameAdapter.ts:565
 msgctxt "query field"
 msgid "效果"
 msgstr "Effect"
@@ -4841,12 +4861,12 @@ msgctxt "query field"
 msgid "有计划"
 msgstr "Has plan"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:488
+#: src/pkg/cpp-arknights/GameAdapter.ts:502
 msgctxt "query field"
 msgid "模组名"
 msgstr "Module name"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:495
+#: src/pkg/cpp-arknights/GameAdapter.ts:509
 msgctxt "query field"
 msgid "模组等级"
 msgstr "Module level"
@@ -4866,7 +4886,7 @@ msgctxt "query field"
 msgid "等级"
 msgstr "Level"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:391
+#: src/pkg/cpp-arknights/GameAdapter.ts:405
 msgctxt "query field"
 msgid "精二直升价值"
 msgstr "E2 voucher value"
@@ -4886,22 +4906,27 @@ msgctxt "query field"
 msgid "职业"
 msgstr "Class"
 
+#: src/pkg/cpp-arknights/GameAdapter.ts:368
+msgctxt "query field"
+msgid "获得时间"
+msgstr "Date obtained"
+
 #: src/pkg/cpp-arknights/GameAdapter.ts:295
 msgctxt "query field"
 msgid "西文代号"
 msgstr "Western name"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:563
+#: src/pkg/cpp-arknights/GameAdapter.ts:577
 msgctxt "query field"
 msgid "解锁所需等级"
 msgstr "Unlock level"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:557
+#: src/pkg/cpp-arknights/GameAdapter.ts:571
 msgctxt "query field"
 msgid "解锁所需精英化"
 msgstr "Unlock elite"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:583
+#: src/pkg/cpp-arknights/GameAdapter.ts:597
 msgctxt "query field"
 msgid "解锁花费"
 msgstr "Unlock cost"
@@ -4956,12 +4981,12 @@ msgctxt "query menu"
 msgid "全部"
 msgstr "All"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:832
+#: src/pkg/cpp-arknights/GameAdapter.ts:846
 msgctxt "query menu"
 msgid "全部 4–6 星干员"
 msgstr "Every 4–6★ operator"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:865
+#: src/pkg/cpp-arknights/GameAdapter.ts:879
 msgctxt "query menu"
 msgid "全部 4–6 星干员的技能"
 msgstr "Every skill of the 4–6★ operators"
@@ -4971,7 +4996,7 @@ msgctxt "query menu"
 msgid "关闭编辑"
 msgstr "Close the editor"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:611
+#: src/pkg/cpp-arknights/GameAdapter.ts:625
 msgctxt "query menu"
 msgid "养成成本"
 msgstr "Training costs"
@@ -4981,7 +5006,7 @@ msgctxt "query menu"
 msgid "只列出还没练到的"
 msgstr "Only those not trained this far yet"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:612
+#: src/pkg/cpp-arknights/GameAdapter.ts:626
 msgctxt "query menu"
 msgid "基建技能"
 msgstr "Base skills"
@@ -4991,7 +5016,7 @@ msgctxt "query menu"
 msgid "已持有"
 msgstr "Owned"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:828
+#: src/pkg/cpp-arknights/GameAdapter.ts:842
 msgctxt "query menu"
 msgid "已持有和计划精二的干员，还没精二的"
 msgstr "Owned or planned to E2, not E2 yet"
@@ -5001,12 +5026,12 @@ msgctxt "query menu"
 msgid "已持有和计划里的干员，还没解锁的基建技能"
 msgstr "Base skills not unlocked yet, of owned and planned operators"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:896
+#: src/pkg/cpp-arknights/GameAdapter.ts:910
 msgctxt "query menu"
 msgid "已持有的干员，从精零 1 级练到现在花了多少"
 msgstr "What each owned operator has cost from E0 level 1 to now"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:861
+#: src/pkg/cpp-arknights/GameAdapter.ts:875
 msgctxt "query menu"
 msgid "已持有的干员和计划专三的技能，还没专三的"
 msgstr "Skills of owned operators or planned to M3, not M3 yet"
@@ -5031,7 +5056,7 @@ msgctxt "query menu"
 msgid "更多视图"
 msgstr "More views"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:610
+#: src/pkg/cpp-arknights/GameAdapter.ts:624
 msgctxt "query menu"
 msgid "练度统计"
 msgstr "Training surveys"
@@ -5082,17 +5107,17 @@ msgctxt "query operator"
 msgid "结尾是"
 msgstr "ends with"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:520
+#: src/pkg/cpp-arknights/GameAdapter.ts:534
 msgctxt "query sub query"
 msgid "基建技能"
 msgstr "Base skill"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:410
+#: src/pkg/cpp-arknights/GameAdapter.ts:424
 msgctxt "query sub query"
 msgid "技能"
 msgstr "Skill"
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:477
+#: src/pkg/cpp-arknights/GameAdapter.ts:491
 msgctxt "query sub query"
 msgid "模组"
 msgstr "Module"
@@ -6058,14 +6083,14 @@ msgctxt "training cost"
 msgid "最多 %s"
 msgstr "Max %s"
 
-#: src/components/arknights/extraFields.tsx:192
+#: src/components/arknights/extraFields.tsx:193
 msgctxt "training cost"
 msgid "最多：从专零用时能省的；条上浅蓝的那段是已经练掉的。"
 msgstr ""
 "Max: what it saves if used from M0; the light blue part of the bar is "
 "already trained."
 
-#: src/components/arknights/extraFields.tsx:171
+#: src/components/arknights/extraFields.tsx:172
 msgctxt "training cost"
 msgid "最多：从精零 1 级用时能省的；条上浅蓝的那段是已经练掉的。"
 msgstr ""
@@ -6123,13 +6148,13 @@ msgid "效率"
 msgstr "Efficiency"
 
 #. %s: a percentage like 54%
-#: src/components/arknights/extraFields.tsx:150
+#: src/components/arknights/extraFields.tsx:151
 msgctxt "training cost"
 msgid "效率 %s"
 msgstr "Eff. %s"
 
 #. %s: a list like 4★ 2022, 5★ 3765, 6★ 5735
-#: src/components/arknights/extraFields.tsx:174
+#: src/components/arknights/extraFields.tsx:175
 msgctxt "training cost"
 msgid ""
 "效率：现在能省的，占同星级最多能省的几成；条的全长就是同星级最多（%s）。"
@@ -6138,7 +6163,7 @@ msgstr ""
 "operator of the same rarity; the full bar is that most (%s)."
 
 #. %s: a list like 4★ 1472, 5★ 2909, 6★ 4272
-#: src/components/arknights/extraFields.tsx:195
+#: src/components/arknights/extraFields.tsx:196
 msgctxt "training cost"
 msgid ""
 "效率：现在能省的，占同星级所有技能里最多能省的几成；条的全长就是同星级最多"
@@ -6174,7 +6199,7 @@ msgctxt "training cost"
 msgid "现在到目标的材料"
 msgstr "Materials from now to the goal"
 
-#: src/components/arknights/extraFields.tsx:187
+#: src/components/arknights/extraFields.tsx:188
 msgctxt "training cost"
 msgid ""
 "现在用技巧集能省多少：这个技能从现在的专精到专三的材料价值。已经专精过的那几"
@@ -6183,7 +6208,7 @@ msgstr ""
 "What an M3 voucher saves now: the materials for this skill from its current "
 "mastery to M3. Mastery levels already trained can no longer be saved."
 
-#: src/components/arknights/extraFields.tsx:166
+#: src/components/arknights/extraFields.tsx:167
 msgctxt "training cost"
 msgid ""
 "现在用特训邀请函能省多少：从现在的练度到精二 1 级的材料价值。已经练过的那一段"

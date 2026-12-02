@@ -177,6 +177,57 @@ describe('mergeSklandData', () => {
     expect(fromCultivate.current.char_010_chen.potentialRank).toBe(5)
   })
 
+  describe('trust and the time obtained', () => {
+    const chenWithFile = { ...chen, favorPercent: 150, gainTime: 1663255936 }
+    const cultivateChen = {
+      characters: [
+        {
+          id: 'char_010_chen',
+          level: 1,
+          evolvePhase: 0,
+          mainSkillLevel: 1,
+          skills: [],
+          equips: [],
+          potentialRank: 0,
+        },
+      ],
+      items: [],
+    }
+
+    it('reads data with or without them', () => {
+      expect(parseSklandData(JSON.stringify({ chars: [chenWithFile] })).data.chars[0]).toMatchObject({
+        favorPercent: 150,
+        gainTime: 1663255936,
+      })
+      expect(parseSklandData(JSON.stringify({ chars: [chen] })).data.chars[0]).not.toHaveProperty('favorPercent')
+    })
+
+    it('writes them from chars', () => {
+      const draft = { current: {} as Record<string, ArknightsCharacterStatus>, items: {} }
+      mergeSklandData(ga, draft, empty, sklandData({ chars: [chenWithFile] }))
+      expect(draft.current.char_010_chen).toMatchObject({ favorPercent: 150, gainTime: 1663255936 })
+    })
+
+    it('writes them from chars when the statuses come from cultivate, which lacks them', () => {
+      const draft = { current: {} as Record<string, ArknightsCharacterStatus>, items: {} }
+      mergeSklandData(ga, draft, empty, sklandData({ chars: [chenWithFile], cultivate: cultivateChen }))
+      expect(draft.current.char_010_chen).toMatchObject({ favorPercent: 150, gainTime: 1663255936 })
+    })
+
+    it('keeps what was there for a field an entry lacks', () => {
+      const draft = { current: { char_010_chen: status({ favorPercent: 90, gainTime: 1600000000 }) }, items: {} }
+      mergeSklandData(ga, draft, empty, sklandData({ chars: [{ ...chen, favorPercent: 120 }] }))
+      expect(draft.current.char_010_chen).toMatchObject({ favorPercent: 120, gainTime: 1600000000 })
+    })
+
+    it('gives no status to an operator that cultivate does not hold', () => {
+      const draft = { current: {} as Record<string, ArknightsCharacterStatus>, items: {} }
+      const ifrit = { ...chenWithFile, charId: 'char_009_12fce', skills: [], equip: [] }
+      mergeSklandData(ga, draft, empty, sklandData({ chars: [chenWithFile, ifrit], cultivate: cultivateChen }))
+      expect(Object.keys(draft.current)).toEqual(['char_010_chen'])
+    })
+  })
+
   it('writes cultivate characters and items', () => {
     const draft = {
       current: { char_009_12fce: status({ elite: 1, level: 1 }) },

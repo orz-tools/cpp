@@ -7,6 +7,7 @@ import { Arknights, ArknightsAdapter, ArknightsCharacterStatus, Character } from
 import { BaseSkillState, baseSkillState, reached, unlockCost, unlockFrom } from '../../pkg/cpp-arknights/baseSkills'
 import { getBuildingBuffDetail } from '../../pkg/cpp-arknights/details'
 import { parseRichText } from '../../pkg/cpp-arknights/richText'
+import { trustText } from '../../pkg/cpp-arknights/statusEdit'
 import { RankKind, TrainingCost, efficiencyPercent, showsMost } from '../../pkg/cpp-arknights/trainingCost'
 import { FieldContext, Querier } from '../../pkg/cpp-basic'
 import { gt } from '../../pkg/gt'
@@ -412,6 +413,10 @@ export const extraFields: IGameComponent['extraFields'] = {
     percentageFormatter,
     percentageStyle,
   ),
+  'current.trust': createSimpleExtraField('current.trust', 65, (v: number) => trustText(v), percentageStyle),
+  'current.gainDate': createSimpleExtraField('current.gainDate', 100, (v: string) => v || '—', {
+    fontFamily: 'monospace',
+  }),
   'cost.elite2': createVoucherField('elite2', Elite2Tip),
   'cost.invested': createCostField('cost.invested', (tc, c, current) => tc.invested(c, current)?.value ?? null),
   'skill.cost.mastery3': createVoucherField('mastery3', Mastery3Tip),

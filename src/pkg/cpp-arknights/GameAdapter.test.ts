@@ -4,7 +4,7 @@ import type { DataContainerObject } from '../dccache'
 import { Character } from './DataManager'
 import { ArknightsAdapter } from './GameAdapter'
 import { HeyboxSurveySource, YituliuSurveySource } from './survey'
-import { Arknights, ArknightsRegion, PreferenceKeys, SurveySourceKey } from './types'
+import { Arknights, ArknightsCharacterStatus, ArknightsRegion, PreferenceKeys, SurveySourceKey } from './types'
 
 vi.mock('localforage', () => ({
   default: {
@@ -202,6 +202,39 @@ describe('ArknightsAdapter', () => {
     expect(ga.applyPreferenceSnapshot(changed)).toBe(true)
     expect(ga.applyPreferenceSnapshot(changed)).toBe(false)
     expect(ga.getItemValueConfig().stageScope).toBe('mainline')
+  })
+
+  describe('trust and date obtained fields', () => {
+    const fields = () => new ArknightsAdapter().getRootCharacterQuery().fields
+    const read = (id: string, current: Partial<ArknightsCharacterStatus>) =>
+      fields()
+        .get(id)!
+        .getter({
+          key: id,
+          character: {} as Character,
+          current: current as ArknightsCharacterStatus,
+          goal: undefined,
+          args: [],
+        })
+
+    it('read the current status', () => {
+      const gainTime = new Date(2022, 8, 15, 23, 32).getTime() / 1000
+      expect(read('current.trust', { favorPercent: 150 })).toBe(150)
+      expect(read('current.gainDate', { gainTime })).toBe('2022-09-15')
+    })
+
+    it('are NaN and empty while unknown', () => {
+      expect(read('current.trust', {})).toBeNaN()
+      expect(read('current.gainDate', {})).toBe('')
+    })
+
+    it('answer to their short names, and have no goal twin', () => {
+      const f = fields()
+      expect(f.get('trust')).toBe(f.get('current.trust'))
+      expect(f.get('gainDate')).toBe(f.get('current.gainDate'))
+      expect(f.has('goal.trust')).toBe(false)
+      expect(f.has('goal.gainDate')).toBe(false)
+    })
   })
 
   it('shows potential unless turned off', () => {

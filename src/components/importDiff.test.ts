@@ -44,6 +44,15 @@ describe('Arknights statusForImportDiff', () => {
     expect(statusDiffs(before, after, empty, compared)).toEqual([])
   })
 
+  it('lists no operator whose trust or time obtained alone changed or first came in', () => {
+    const before = { a: status(), b: status({ favorPercent: 100, gainTime: 1 }) }
+    const after = {
+      a: status({ favorPercent: 200, gainTime: 1663255936 }),
+      b: status({ favorPercent: 150, gainTime: 1663255936 }),
+    }
+    expect(statusDiffs(before, after, empty, compared)).toEqual([])
+  })
+
   it('still lists an operator whose potential changed along with something else', () => {
     const before = { a: status({ elite: 1, level: 70 }) }
     const after = { a: status({ level: 80, potentialRank: 5 }) }

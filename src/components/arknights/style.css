@@ -583,6 +583,36 @@
   height: 18px;
 }
 
+/* Trust and date obtained: the glyph takes the place of the other rows' 20px icons, so the names line up */
+.cpp-charstat-glyph {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 20px;
+  height: 20px;
+  color: var(--bp-typography-color-muted);
+}
+
+/* As wide as a row of cells, so the boxes line up with 潜能's */
+.bp6-input-group.cpp-charstat-trust,
+.bp6-input-group.cpp-charstat-gain {
+  flex: none;
+  width: 144px;
+}
+
+.cpp-charstat-trust > .bp6-input,
+.cpp-charstat-gain > .bp6-input {
+  height: 28px;
+  font-size: 13px;
+}
+
+.cpp-charstat-unit {
+  display: inline-block;
+  padding: 0 8px 0 2px;
+  line-height: 28px;
+  color: var(--bp-typography-color-muted);
+}
+
 .cpp-charstat-code {
   flex: none;
   font-family: var(--bp-typography-family-mono, monospace);

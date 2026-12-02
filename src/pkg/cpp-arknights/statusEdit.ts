@@ -1,3 +1,4 @@
+import { format, isValid, parse } from 'date-fns'
 import type { Character, CharacterLevel } from './DataManager'
 import type { ArknightsCharacterStatus } from './types'
 
@@ -84,6 +85,59 @@ export function setMod(draft: Status, character: Pick<Character, 'modUnlockLevel
 
 export function setPotential(draft: Status, potentialRank: number) {
   draft.potentialRank = potentialRank
+}
+
+/** null forgets it, which is how a status says it is unknown */
+export function setTrust(draft: Status, favorPercent: number | null) {
+  if (favorPercent === null) delete draft.favorPercent
+  else draft.favorPercent = favorPercent
+}
+
+/** seconds: Unix seconds; null forgets it, as setTrust */
+export function setGainTime(draft: Status, seconds: number | null) {
+  if (seconds === null) delete draft.gainTime
+  else draft.gainTime = seconds
+}
+
+export function trustText(favorPercent: number | undefined) {
+  return favorPercent === undefined || !Number.isFinite(favorPercent) ? '—' : `${favorPercent}%`
+}
+
+/** What the trust box holds: a number to write, null to forget it, undefined to write nothing and show the stored one again */
+export function parseTrustText(text: string): number | null | undefined {
+  const t = text.trim()
+  if (t === '') return null
+  if (!/^\d+$/.test(t)) return undefined
+  return Math.min(parseInt(t, 10), 200)
+}
+
+const GAIN_DATE_FORMAT = 'yyyy-MM-dd'
+
+/**
+ * The first day the date box takes. Arknights opened in 2019; the bound also keeps the years a box passes through
+ * while one is typed digit by digit (0002, 0020, 0202) from being written.
+ */
+export const GAIN_DATE_MIN = '2019-01-01'
+
+/** The local date, as the list's column, the query field and the date box all show it; '' when unknown */
+export function gainDateText(seconds: number | undefined) {
+  return seconds === undefined || !Number.isFinite(seconds) ? '' : format(seconds * 1000, GAIN_DATE_FORMAT)
+}
+
+/**
+ * The date box's value as the time to store: that day at the time of day previous had, or at 00:00 without one. null
+ * for an empty box; undefined for a date that is malformed, before GAIN_DATE_MIN or after today.
+ */
+export function gainTimeFromDate(text: string, previous: number | undefined, today: Date): number | null | undefined {
+  if (text === '') return null
+  const day = parse(text, GAIN_DATE_FORMAT, today)
+  if (!isValid(day) || format(day, GAIN_DATE_FORMAT) !== text) return undefined
+  if (text < GAIN_DATE_MIN || text > format(today, GAIN_DATE_FORMAT)) return undefined
+  if (previous !== undefined && Number.isFinite(previous)) {
+    const at = new Date(previous * 1000)
+    day.setHours(at.getHours(), at.getMinutes(), at.getSeconds())
+  }
+  return Math.floor(day.getTime() / 1000)
 }
 
 export type Cell =
