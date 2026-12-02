@@ -1,4 +1,4 @@
-import { Alignment, Button, Classes, Menu, MenuItem, Navbar, NumericInput, Popover } from '@blueprintjs/core'
+import { Alignment, Button, Classes, Menu, MenuItem, Navbar, NumericInput, PopoverNext } from '@blueprintjs/core'
 import { useAtomValue } from 'jotai'
 import { memo, useEffect, useMemo, useRef, useState } from 'react'
 import useEvent from 'react-use-event-hook'
@@ -8,6 +8,7 @@ import { useComponents } from '../hooks/useComponents'
 import { IGame, IItem } from '../pkg/cpp-basic'
 import { gt } from '../pkg/gt'
 import { ItemIcon } from './Icons'
+import { popoverBase } from './popover'
 
 const formatter = (q: number) => q.toFixed(0)
 const parser = (q: string) => Math.floor(parseFloat(q) || 0)
@@ -229,9 +230,9 @@ const Gap = memo(
   }) => {
     return (
       <div className="cpp-isv-gap" style={style}>
-        <Popover
-          position="bottom-left"
-          usePortal={true}
+        <PopoverNext
+          {...popoverBase}
+          placement="bottom-start"
           content={
             <Menu style={{ overflow: 'auto', maxHeight: '20em' }}>
               {items.map((x) => (
@@ -246,7 +247,7 @@ const Gap = memo(
           }
         >
           <Button variant="minimal" tabIndex={-1} icon={'add'} />
-        </Popover>
+        </PopoverNext>
       </div>
     )
   },

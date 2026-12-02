@@ -13,7 +13,7 @@ import {
   Menu,
   MenuItem,
   NumericInput,
-  Popover,
+  PopoverNext,
   Radio,
   RadioGroup,
   Tag,
@@ -42,6 +42,7 @@ import { StagePopover } from '../ConfigUi'
 import { networkAdvice } from '../Err'
 import { ItemIcon } from '../Icons'
 import { useMissingData } from '../MissingData'
+import { minimalPopover } from '../popover'
 
 // 用每对芯片中 T1 芯片的物品名称呼职业，跟随区服语言
 const CHIP_ITEM_BY_PROFESSION: Record<string, string> = {
@@ -214,10 +215,9 @@ export const ValueConfigDialog = memo(({ onClose }: { onClose: () => void }) => 
             <Radio value="open" label={gt.pgettext('value config', '含开放活动')} />
           </RadioGroup>
           <FormGroup label={gt.pgettext('value config', '排除的关卡')} inline={true}>
-            <Popover
-              usePortal={true}
-              minimal={true}
-              position="bottom-left"
+            <PopoverNext
+              {...minimalPopover}
+              placement="bottom-start"
               content={
                 <StagePopover
                   stageIds={Object.keys(stageInfos)}
@@ -233,7 +233,7 @@ export const ValueConfigDialog = memo(({ onClose }: { onClose: () => void }) => 
                       .replaceAll('%d', String(excludedCount))
                   : gt.pgettext('value config', '无')}
               </Button>
-            </Popover>
+            </PopoverNext>
           </FormGroup>
           <FormGroup
             label={gt.pgettext('value config', '样本量阈值')}

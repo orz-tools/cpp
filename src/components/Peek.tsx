@@ -1,4 +1,4 @@
-import { Button, Overlay2, Popover, PopoverProps } from '@blueprintjs/core'
+import { Button, MiddlewareConfig, Overlay2, PopoverNext } from '@blueprintjs/core'
 import { useAtom, useAtomValue, useSetAtom, useStore } from 'jotai'
 import { selectAtom } from 'jotai/utils'
 import React, { createContext, memo, useContext, useEffect, useId, useMemo, useRef, useState } from 'react'
@@ -153,9 +153,10 @@ export const PeekCard = memo(
   },
 )
 
-// 纵向放不下时往上挪，顶上让出 40px 的顶栏
-const peekPopoverModifiers: PopoverProps['modifiers'] = {
-  preventOverflow: { options: { padding: { top: 48, right: 8, bottom: 8, left: 8 } } },
+// 纵向放不下时往上挪，顶上让出 40px 的顶栏。hide：目标滚出列表时弹窗带上 reference-hidden，App.css 靠它藏起弹窗
+const peekPopoverMiddleware: MiddlewareConfig = {
+  shift: { padding: { top: 48, right: 8, bottom: 8, left: 8 } },
+  hide: {},
 }
 
 /** Blueprint 把焦点放在卡片外面的陷阱元素上，要 Tab 两下才到图钉；直接放在卡片上，下一帧它看到焦点已经在里面就不动 */
@@ -201,7 +202,7 @@ export const PeekTrigger = ({
   const setOpen = useSetAtom(openPeekAtom)
   const setPins = useSetAtom(pinnedPeeksAtom)
   const showPinned = useShowPinned()
-  // 关上以后 Popover 还要画着它淡出；content 一空，Popover 就换掉整个目标，焦点回不来
+  // 关上以后弹窗还要画着它淡出；content 一空，PopoverNext 当场卸掉弹窗，onClosed 不来，焦点回不来
   const [last, setLast] = useState<PeekStack>([peek])
   if (open && open.stack !== last) setLast(open.stack)
   const shown = open?.stack ?? last
@@ -229,7 +230,7 @@ export const PeekTrigger = ({
 
   if (!kind) return renderTarget(null)
   return (
-    <Popover
+    <PopoverNext
       isOpen={open != null}
       onInteraction={(next) => {
         if (!next) close()
@@ -241,7 +242,7 @@ export const PeekTrigger = ({
       // Blueprint 还焦点时不看焦点已经去了哪里，而且会把列表滚到这一行：卡片随行滚走以后点另一样东西，列表就跳回来。
       // 只在焦点跟着卡片没了时还，不滚动
       shouldReturnFocusOnClose={false}
-      modifiers={peekPopoverModifiers}
+      middleware={peekPopoverMiddleware}
       onOpening={onOpening}
       onClosed={(node) => {
         const active = document.activeElement

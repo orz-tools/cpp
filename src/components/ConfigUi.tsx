@@ -8,7 +8,7 @@ import {
   MenuDivider,
   MenuItem,
   NonIdealState,
-  Popover,
+  PopoverNext,
   Tag,
 } from '@blueprintjs/core'
 import { useAtom, useAtomValue } from 'jotai'
@@ -18,6 +18,7 @@ import { useAtoms, useCpp, useGameAdapter, useGameDataGeneration } from '../Cpp'
 import { useComponents } from '../hooks/useComponents'
 import { gt } from '../pkg/gt'
 import { DescriptionMenuItem } from './AboutList'
+import { minimalPopover } from './popover'
 import { StageCategoryGroup, groupStages } from './stageGroups'
 import { SampleTag } from './Value'
 
@@ -72,11 +73,11 @@ export const ConfigMenu = memo(({ className }: { className?: string }) => {
 
 export const ConfigButton = memo(() => {
   return (
-    <Popover usePortal={true} minimal={true} content={<ConfigMenu />} position="bottom-left">
+    <PopoverNext {...minimalPopover} content={<ConfigMenu />} placement="bottom-start">
       <Button icon={'properties'} variant="minimal" endIcon={'chevron-down'}>
         <span className="cpp-very-compact">{gt.gettext('选项')}</span>
       </Button>
-    </Popover>
+    </PopoverNext>
   )
 })
 
@@ -335,7 +336,7 @@ export const RegionButton = memo(() => {
   if (regions.length <= 1) return null
 
   return (
-    <Popover usePortal={true} minimal={true} content={<RegionMenu style={regionMenuStyle} />} position="bottom-right">
+    <PopoverNext {...minimalPopover} content={<RegionMenu style={regionMenuStyle} />} placement="bottom-end">
       <Button
         icon={
           <>
@@ -353,6 +354,6 @@ export const RegionButton = memo(() => {
           <span className="cpp-very-compact">{currentRegion?.name || region}</span>
         )}
       </Button>
-    </Popover>
+    </PopoverNext>
   )
 })

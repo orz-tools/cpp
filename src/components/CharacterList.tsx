@@ -8,9 +8,9 @@ import {
   MenuDivider,
   MenuItem,
   Navbar,
+  MiddlewareConfig,
   NonIdealState,
-  Popover,
-  PopoverProps,
+  PopoverNext,
   PopupKind,
   Spinner,
   Tag,
@@ -56,6 +56,7 @@ import { ValueTag } from './Value'
 import { useDossierOpenFor, useOpenCharacterDossier, useShowCharacterDossier } from './dossierHooks'
 import { STATUS_SECTION_ID } from './dossierState'
 import { inRanges, listGaps } from './listDrag'
+import { minimalPopover, popoverBase } from './popover'
 import { IGameComponent } from './types'
 import {
   FieldConfiguration,
@@ -262,10 +263,12 @@ export const CharacterLookupMenuItems = memo(({ character }: { character: IChara
   )
 })
 
-// 纵向放不下时交给 preventOverflow 往上挪，不因此翻到左边；顶上让出 40px 的顶栏
-const statusPopoverModifiers: PopoverProps['modifiers'] = {
-  flip: { options: { fallbackPlacements: ['left-start'], altAxis: false } },
-  preventOverflow: { options: { altAxis: true, tether: false, padding: { top: 48, right: 8, bottom: 8, left: 8 } } },
+// 纵向放不下时交给 shift 往上挪，不因此翻到左边；顶上让出 40px 的顶栏。
+// hide：行滚出列表时弹窗带上 reference-hidden，App.css 靠它藏起弹窗
+const statusPopoverMiddleware: MiddlewareConfig = {
+  flip: { fallbackPlacements: ['left-start'], crossAxis: false },
+  shift: { crossAxis: true, padding: { top: 48, right: 8, bottom: 8, left: 8 } },
+  hide: {},
 }
 
 /**
@@ -492,13 +495,13 @@ const CharacterMenu = memo(
           </a>
         </ContextMenu>
         {renderExtraFields ? renderExtraFields(item) : null}
-        <Popover
-          usePortal={true}
+        <PopoverNext
+          {...popoverBase}
           popoverClassName="cpp-popover cpp-status-popover"
           popupKind={PopupKind.DIALOG}
           content={<StatusPopoverContent character={character} initialGoal={false} />}
           placement="right-start"
-          modifiers={statusPopoverModifiers}
+          middleware={statusPopoverMiddleware}
           onOpening={raisePortal}
         >
           <a
@@ -509,14 +512,14 @@ const CharacterMenu = memo(
           >
             {currentStatus}
           </a>
-        </Popover>
-        <Popover
-          usePortal={true}
+        </PopoverNext>
+        <PopoverNext
+          {...popoverBase}
           popoverClassName="cpp-popover cpp-status-popover"
           popupKind={PopupKind.DIALOG}
           content={<StatusPopoverContent character={character} initialGoal={true} />}
           placement="right-start"
-          modifiers={statusPopoverModifiers}
+          middleware={statusPopoverMiddleware}
           onOpening={raisePortal}
         >
           <a
@@ -527,7 +530,7 @@ const CharacterMenu = memo(
           >
             {goalStatus}
           </a>
-        </Popover>
+        </PopoverNext>
       </li>
     )
   },
@@ -996,9 +999,8 @@ const QueryBuilderRight = memo(() => {
 
   return (
     <>
-      <Popover
-        usePortal={true}
-        minimal={true}
+      <PopoverNext
+        {...minimalPopover}
         placement="bottom-end"
         content={
           <Menu className="cpp-query-menu">
@@ -1058,7 +1060,7 @@ const QueryBuilderRight = memo(() => {
           title={gt.pgettext('query menu', '更多视图')}
           aria-label={gt.pgettext('query menu', '更多视图')}
         />
-      </Popover>
+      </PopoverNext>
       <Button
         variant="minimal"
         icon={'edit'}
