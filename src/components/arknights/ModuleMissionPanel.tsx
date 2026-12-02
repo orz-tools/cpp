@@ -8,8 +8,9 @@ import {
   Menu,
   MenuDivider,
   MenuItem,
+  MiddlewareConfig,
   NonIdealState,
-  Popover,
+  PopoverNext,
   PopoverTargetProps,
   PopupKind,
   Tag,
@@ -44,6 +45,7 @@ import { PeekTrigger } from '../Peek'
 import { AppToaster } from '../Toaster'
 import { PopOutWindowContext, useOpenCharacterDossier } from '../dossierHooks'
 import { usePhoneLayout } from '../phoneLayout'
+import { minimalPopover } from '../popover'
 import { clearRosterPin, setRosterPin } from '../rosterPin'
 import { SidebarPanel } from '../types'
 import { ProfessionIcon } from './Icons'
@@ -562,7 +564,7 @@ const EMPTY_PROS: ReadonlySet<Profession> = new Set()
  * 放在下面时，下面放不下就往上挪，盖住那一行也要整个露在窗口里：大窗口拉窄成一栏时，那一行可能在窗口下半截。
  * 放在右边时上下挪本来就有
  */
-const keepInView = { options: { altAxis: true } }
+const keepInView = { crossAxis: true }
 
 /**
  * 「还能编入」那一行打开的候选弹窗。没有候选（包括编满了）时那一行不是按钮，children 拿到的是 undefined；
@@ -587,18 +589,15 @@ const TagAlongPicker = ({
   const phone = usePhoneLayout()
   const target = useRef<HTMLDivElement | null>(null)
   // 侧栏里那一行比侧栏窄一截，还要看有没有滚动条，所以打开时再量
-  const offset = useMemo(
-    () => ({
-      enabled: true,
-      options: {
-        offset: (): [number, number] => {
-          const edge = clearOf ? target.current?.closest(clearOf)?.getBoundingClientRect().right : undefined
-          const right = target.current?.getBoundingClientRect().right ?? 0
-          return [0, edge != null ? edge - right + 4 : 4]
-        },
-      },
-    }),
-    [clearOf],
+  const [gap, setGap] = useState(4)
+  const measureGap = () => {
+    const edge = clearOf ? target.current?.closest(clearOf)?.getBoundingClientRect().right : undefined
+    const right = target.current?.getBoundingClientRect().right ?? 0
+    return edge != null ? edge - right + 4 : 4
+  }
+  const middleware = useMemo<MiddlewareConfig>(
+    () => ({ offset: { mainAxis: gap }, ...(placement === 'bottom-start' ? { shift: keepInView } : {}) }),
+    [gap, placement],
   )
   const candidates = useMemo(() => tagAlongCandidates(board, ticket), [board, ticket])
   const count = candidates.planned.length + candidates.others.length
@@ -655,13 +654,18 @@ const TagAlongPicker = ({
     )
   }
   return (
-    <Popover
+    <PopoverNext
+      {...minimalPopover}
       isOpen={open}
-      onInteraction={(next) => (next ? setOpen(true) : close())}
+      onInteraction={(next) => {
+        if (next) {
+          setGap(measureGap())
+          setOpen(true)
+        } else close()
+      }}
       placement={placement}
-      minimal={true}
       popupKind={PopupKind.DIALOG}
-      modifiers={{ offset, preventOverflow: placement === 'bottom-start' ? keepInView : undefined }}
+      middleware={middleware}
       popoverClassName="cpp-mm-picker-popover"
       onOpened={focusFirst}
       content={<PickerContent ticket={ticket} board={board} candidates={candidates} pros={pros} onPros={setPros} />}
@@ -1270,8 +1274,8 @@ const ScopeRow = memo(() => {
     })
   return (
     <div className="cpp-mm-scope">
-      <Popover
-        minimal={true}
+      <PopoverNext
+        {...minimalPopover}
         placement="bottom-start"
         content={
           <Menu>
@@ -1293,7 +1297,7 @@ const ScopeRow = memo(() => {
           text={scopeNames[prefs.scope].toString()}
           title={gt.pgettext('module mission', '范围')}
         />
-      </Popover>
+      </PopoverNext>
       <ButtonGroup variant="minimal" size="small">
         {[6, 5, 4].map((r) => {
           const on = prefs.rarities.includes(r)

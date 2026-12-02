@@ -475,7 +475,7 @@ body {
   overscroll-behavior: contain;
 }
 
-/* Popper flags a row scrolled out of the list; Blueprint has no style for it */
+/* The hide middleware flags a row scrolled out of the list; Blueprint has no style for it */
 .cpp-status-popover.bp6-popover-reference-hidden {
   visibility: hidden;
 }
@@ -1375,7 +1375,7 @@ body {
   overscroll-behavior: contain;
 }
 
-/* Popper flags a target scrolled out of its list; Blueprint has no style for it */
+/* The hide middleware flags a target scrolled out of its list; Blueprint has no style for it */
 .cpp-peek-popover.bp6-popover-reference-hidden {
   visibility: hidden;
 }

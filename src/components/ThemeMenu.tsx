@@ -1,7 +1,8 @@
-import { Button, IconName, Menu, MenuDivider, MenuItem, Popover } from '@blueprintjs/core'
+import { Button, IconName, Menu, MenuDivider, MenuItem, PopoverNext } from '@blueprintjs/core'
 import { memo } from 'react'
 import { gt } from '../pkg/gt'
 import { THEME_SETTINGS, ThemeSetting, setThemeSetting, useSystemDark, useThemeSetting } from '../theme'
+import { minimalPopover } from './popover'
 
 const THEME_ICONS: Record<ThemeSetting, IconName> = { system: 'desktop', light: 'flash', dark: 'moon' }
 
@@ -45,8 +46,8 @@ export const ThemeButton = memo(() => {
   const setting = useThemeSetting()
   const label = gt.gettext('外观')
   return (
-    <Popover usePortal={true} minimal={true} content={<ThemeMenu />} position="bottom-right">
+    <PopoverNext {...minimalPopover} content={<ThemeMenu />} placement="bottom-end">
       <Button variant="minimal" icon={themeIcon(setting)} endIcon="chevron-down" title={label} aria-label={label} />
-    </Popover>
+    </PopoverNext>
   )
 })

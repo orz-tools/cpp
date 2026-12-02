@@ -7,7 +7,7 @@ import {
   Menu,
   MenuDivider,
   MenuItem,
-  Popover,
+  PopoverNext,
   Tag,
 } from '@blueprintjs/core'
 import { useAtom, useAtomValue } from 'jotai'
@@ -15,6 +15,7 @@ import React, { memo } from 'react'
 import { ValueType, useCpp } from '../Cpp'
 import { useComponents } from '../hooks/useComponents'
 import { PSTR, gt, lpstr } from '../pkg/gt'
+import { minimalPopover } from './popover'
 
 const ValueIcon = {
   [ValueType.Ap]: 'predictive-analysis',
@@ -299,10 +300,10 @@ export const ValueOptionButton = memo(() => {
   const type = useAtomValue(cpp.preferenceAtoms.valueTypeAtom)
 
   return (
-    <Popover usePortal={true} minimal={true} content={<ValueOptionMenu />} position="bottom-left">
+    <PopoverNext {...minimalPopover} content={<ValueOptionMenu />} placement="bottom-start">
       <Button icon={ValueIcon[type]} variant="minimal" endIcon={'chevron-down'}>
         {<span className={'cpp-very-compact'}>{ValueName[type].toString()}</span>}
       </Button>
-    </Popover>
+    </PopoverNext>
   )
 })

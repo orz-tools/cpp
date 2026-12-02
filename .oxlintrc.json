@@ -25,8 +25,21 @@
     // 只对 React Compiler 有意义，构建里没有启用 React Compiler
     "react/incompatible-library": "off",
     "cpp/bundled-icon": "error",
-    // 经典写法的 zod 比 zod/mini 多打包约 16 KB（gzip）；zod/mini 不带报错文案，src/pkg/zod 替它加载
-    "no-restricted-imports": ["error", { "patterns": [{ "regex": "^zod(/|$)", "message": "从 src/pkg/zod 引入 z" }] }]
+    // 经典写法的 zod 比 zod/mini 多打包约 16 KB（gzip）；zod/mini 不带报错文案，src/pkg/zod 替它加载。
+    // Blueprint 的 Popover 已弃用，在 React 19 下每挂一个都往控制台打一条警告
+    "no-restricted-imports": [
+      "error",
+      {
+        "paths": [
+          {
+            "name": "@blueprintjs/core",
+            "importNames": ["Popover"],
+            "message": "用 PopoverNext，先铺上 src/components/popover.ts 的 popoverBase 或 minimalPopover"
+          }
+        ],
+        "patterns": [{ "regex": "^zod(/|$)", "message": "从 src/pkg/zod 引入 z" }]
+      }
+    ]
   },
   "overrides": [
     {

@@ -1,5 +1,5 @@
 import { useAtomValue } from 'jotai'
-import { memo, useEffect, useState } from 'react'
+import { type JSX, memo, useEffect, useState } from 'react'
 import { useCpp } from '../Cpp'
 import { BlobFlavour, BlobImages, badUrl, load } from '../pkg/blobcache'
 import { IItem } from '../pkg/cpp-basic'

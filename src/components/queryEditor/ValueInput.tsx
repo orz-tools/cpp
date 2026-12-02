@@ -1,4 +1,4 @@
-import { Button, Checkbox, HTMLSelect, InputGroup, Menu, MenuItem, Popover, Tag, TagInput } from '@blueprintjs/core'
+import { Button, Checkbox, HTMLSelect, InputGroup, Menu, MenuItem, PopoverNext, Tag, TagInput } from '@blueprintjs/core'
 import { memo, useMemo } from 'react'
 import { FieldOption, QNumber, QStrings, QueryFieldEntry } from '../../pkg/cpp-basic'
 import {
@@ -9,6 +9,7 @@ import {
   writeRegexOperand,
 } from '../../pkg/cpp-basic/queryEditorModel'
 import { gt } from '../../pkg/gt'
+import { minimalPopover } from '../popover'
 import { useDebouncedCommit } from './useDebouncedCommit'
 
 interface ValueInputProps {
@@ -99,9 +100,9 @@ const OptionMultiSelect = memo(
     const toggle = (v: any) => onChange(selected.includes(v) ? selected.filter((x) => x !== v) : [...selected, v])
 
     return (
-      <Popover
+      <PopoverNext
+        {...minimalPopover}
         className="cpp-qe-value"
-        minimal={true}
         placement="bottom-start"
         content={
           <Menu aria-label={label}>
@@ -138,7 +139,7 @@ const OptionMultiSelect = memo(
             )
           }
         />
-      </Popover>
+      </PopoverNext>
     )
   },
 )

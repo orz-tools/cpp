@@ -1,4 +1,4 @@
-import { Button, Classes, Drawer, Menu, Popover, Tab, Tabs, Tag } from '@blueprintjs/core'
+import { Button, Classes, Drawer, Menu, PopoverNext, Tab, Tabs, Tag } from '@blueprintjs/core'
 import { useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { RefObject, memo, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import useEvent from 'react-use-event-hook'
@@ -11,6 +11,7 @@ import { CharacterStatusPopover } from './CharacterStatusPopover'
 import { CachedImg } from './Icons'
 import { dossierAtom, dossierPrefsAtom, useCloseCharacterDossier } from './dossierHooks'
 import { DossierState, STATUS_SECTION_ID, shownSection, visibleSections } from './dossierState'
+import { minimalPopover } from './popover'
 import { watchScrollStrip } from './scrollStrip'
 import { DossierSection } from './types'
 
@@ -76,7 +77,7 @@ const DossierTabs = memo(
   }: {
     character: ICharacter
     sections: DossierSection[]
-    frameRef: RefObject<HTMLDivElement>
+    frameRef: RefObject<HTMLDivElement | null>
   }) => {
     const { section } = useAtomValue(dossierPrefsAtom)
     const setPrefs = useSetAtom(dossierPrefsAtom)
@@ -226,17 +227,17 @@ export const CharacterDossier = memo(() => {
             </div>
           </div>
           {/* Not the list's context menu: the dossier is in no list to sort, and the 练度 page has its own 拉满 and 清空 */}
-          <Popover
+          <PopoverNext
+            {...minimalPopover}
             content={
               <Menu>
                 <CharacterLookupMenuItems character={character} />
               </Menu>
             }
             placement="bottom-end"
-            minimal
           >
             <Button variant="minimal" icon="more" title={gt.gettext('更多')} aria-label={gt.gettext('更多')} />
-          </Popover>
+          </PopoverNext>
           <Button
             variant="minimal"
             icon="cross"

@@ -27,9 +27,9 @@ type ListDragActive<S> = { source: S } & Omit<ListDragStart<unknown>, 'gaps'>
 interface Options<S, T> {
   enabled: boolean
   /** 滚动容器：拖动中捕获指针，指针靠近上下边时滚动它 */
-  scrollRef: RefObject<HTMLElement>
+  scrollRef: RefObject<HTMLElement | null>
   /** 虚拟列表的内容容器，行的 start / end 从它的顶上量起 */
-  contentRef: RefObject<HTMLElement>
+  contentRef: RefObject<HTMLElement | null>
   virtualizer: Virtualizer<HTMLUListElement, Element>
   /** 把手上下各比行缩进几 px */
   handleInset: number
@@ -99,11 +99,11 @@ export function useListDrag<S, T>({
   // 带上悬停的是哪一行：把手的颜色和提示跟着它
   const [handlePos, setHandlePos] = useState<{ left: number; top: number; height: number; source: S }>()
 
-  const session = useRef<Session<S, T>>()
-  const detach = useRef<() => void>()
-  const frame = useRef<number>()
-  const hover = useRef<{ el: Element; source: S }>()
-  const hideTimer = useRef<number>()
+  const session = useRef<Session<S, T>>(undefined)
+  const detach = useRef<() => void>(undefined)
+  const frame = useRef<number>(undefined)
+  const hover = useRef<{ el: Element; source: S }>(undefined)
+  const hideTimer = useRef<number>(undefined)
 
   // 任务列表的行高是量出来的：拖动中滚到新的行，量出的高度在下次 getMeasurements 时才进 measurementsCache
   const measurements = () => {

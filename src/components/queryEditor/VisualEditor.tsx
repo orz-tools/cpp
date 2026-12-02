@@ -5,7 +5,7 @@ import {
   Menu,
   MenuDivider,
   MenuItem,
-  Popover,
+  PopoverNext,
   SegmentedControl,
   Tag,
 } from '@blueprintjs/core'
@@ -31,6 +31,7 @@ import {
   writeBooleanRow,
 } from '../../pkg/cpp-basic/queryEditorModel'
 import { gt } from '../../pkg/gt'
+import { minimalPopover } from '../popover'
 import { ValueInput } from './ValueInput'
 import { FieldCatalog, explainConditionError } from './catalog'
 
@@ -472,9 +473,9 @@ const SelectEditor = memo(
               </Tag>
             )
           })}
-          <Popover content={menu} minimal={true} placement="bottom-start">
+          <PopoverNext {...minimalPopover} content={menu} placement="bottom-start">
             <Button variant="minimal" icon="plus" text={gt.pgettext('query editor', '添加列…')} />
-          </Popover>
+          </PopoverNext>
         </div>
         {selectedEntries.some((x) => !x) ? (
           <div className="cpp-qe-row-message" role="alert">

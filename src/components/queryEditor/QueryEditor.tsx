@@ -1,4 +1,4 @@
-import { Alert, Button, Icon, Menu, MenuItem, Popover, SegmentedControl } from '@blueprintjs/core'
+import { Alert, Button, Icon, Menu, MenuItem, PopoverNext, SegmentedControl } from '@blueprintjs/core'
 import deepEqual from 'deep-equal'
 import { atom, useAtom, useAtomValue, useSetAtom } from 'jotai'
 import { memo, useEffect, useMemo, useState } from 'react'
@@ -8,6 +8,7 @@ import { QueryParam } from '../../pkg/cpp-basic'
 import { normalizeQuery } from '../../pkg/cpp-basic/queryEditorModel'
 import { SavedQuery, UserData } from '../../pkg/cpp-core/UserData'
 import { gt } from '../../pkg/gt'
+import { popoverBase } from '../popover'
 import {
   ListModeAll,
   ListModeFav,
@@ -355,7 +356,8 @@ const QueryEditorPanel = memo(() => {
             {gt.pgettext('query editor', '保存')}
           </Button>
         ) : null}
-        <Popover
+        <PopoverNext
+          {...popoverBase}
           isOpen={saveAsOpen}
           onInteraction={(next) => setSaveAsOpen(next && error == null)}
           placement="bottom-end"
@@ -370,13 +372,15 @@ const QueryEditorPanel = memo(() => {
           <Button intent={writable ? 'none' : 'primary'} disabled={error != null}>
             {gt.pgettext('query editor', '另存为…')}
           </Button>
-        </Popover>
+        </PopoverNext>
         {moreItems.length > 0 ? (
-          <Popover
+          <PopoverNext
+            {...popoverBase}
             isOpen={more !== 'closed'}
             onInteraction={(next) => setMore(next ? (more === 'closed' ? 'menu' : more) : 'closed')}
             placement="bottom-end"
-            minimal={more === 'menu'}
+            arrow={more !== 'menu'}
+            animation={more === 'menu' ? 'minimal' : 'scale'}
             content={
               more === 'rename' && source.kind === 'saved' ? (
                 <NameDialog
@@ -398,7 +402,7 @@ const QueryEditorPanel = memo(() => {
               title={gt.pgettext('query editor', '更多操作')}
               aria-label={gt.pgettext('query editor', '更多操作')}
             />
-          </Popover>
+          </PopoverNext>
         ) : null}
         <Button
           variant="minimal"

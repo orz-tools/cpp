@@ -12,7 +12,7 @@ import {
   MenuDivider,
   MenuItem,
   Navbar,
-  Popover,
+  PopoverNext,
   Spinner,
   Tag,
   useOverlayStack,
@@ -38,6 +38,7 @@ import { PhoneTabBar } from './components/PhoneTabBar'
 import { requeryList } from './components/planBatch'
 import { BackGuardEvent, closeTopOverlay, initialBackGuard, openOverlays, stepBackGuard } from './components/phoneBack'
 import { PhoneArea, phoneAreaAtom, phoneSectionOf, usePhoneLayout } from './components/phoneLayout'
+import { minimalPopover } from './components/popover'
 import { ProfileMenu, ProfileTitle } from './components/Profile'
 import { RosterImageMenuItem, useHasRosterImage } from './components/rosterImage/entries'
 import { Sidebar, usePhoneMoreLayer } from './components/Sidebar'
@@ -120,20 +121,19 @@ const ClosureButtonHeading = memo(() => {
     <Navbar.Heading style={{ display: 'flex', flexDirection: 'row', alignItems: 'center' }}>
       <img src="/favicon.png" alt="Closure++ logo" width="24" height="24" title="" style={{ marginRight: 4 }} />
       <code>{`Closure`}</code>
-      <Popover
-        usePortal={true}
-        minimal={true}
+      <PopoverNext
+        {...minimalPopover}
         content={
           <Menu>
             <ProfileMenu />
           </Menu>
         }
-        position="bottom-left"
+        placement="bottom-start"
       >
         <Button variant="minimal" style={{ paddingLeft: 0, paddingRight: 0 }}>
           <ProfileTitle codename={ga.getCodename()} profile={cpp.instanceName} />
         </Button>
-      </Popover>
+      </PopoverNext>
       <code>{`++`}</code>
       {/* <code>{`Closure++`}</code> */}
     </Navbar.Heading>
@@ -339,20 +339,19 @@ const DataDropdown = memo(() => {
   })
   const close = useEvent(() => setIsOpen(false))
   return (
-    <Popover
-      usePortal={true}
-      minimal={true}
+    <PopoverNext
+      {...minimalPopover}
       isOpen={isOpen}
       onInteraction={(next) => setIsOpen(next)}
       onOpened={focusPasteBox}
       content={<DataMenu pasteBoxRef={pasteBoxRef} onImported={close} />}
-      position="bottom-right"
+      placement="bottom-end"
     >
       {/* Blueprint marks the target active only for uncontrolled popovers */}
       <Button icon={'th-derived'} variant="minimal" endIcon={'chevron-down'} active={isOpen}>
         <span className="cpp-very-compact">{gt.gettext('导入/导出')}</span>
       </Button>
-    </Popover>
+    </PopoverNext>
   )
 })
 

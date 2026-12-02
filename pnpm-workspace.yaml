@@ -8,5 +8,14 @@ overrides:
   '@blueprintjs/icons': 6.17.0
   gettext-extractor>glob: ^14.0.2
 
+# Their peer ranges stop at React 18 and no release lifts them; neither reaches React in our bundle.
+# react-popper only backs Blueprint's legacy Popover, which we do not use; we import only the
+# React-free `search` from text-search-engine's main entry.
+peerDependencyRules:
+  allowedVersions:
+    react-popper>react: '19'
+    react-popper>react-dom: '19'
+    text-search-engine>react: '19'
+
 patchedDependencies:
   '@blueprintjs/icons@6.17.0': patches/@blueprintjs__icons@6.17.0.patch

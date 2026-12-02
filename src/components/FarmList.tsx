@@ -7,7 +7,7 @@ import {
   MenuItem,
   Navbar,
   NonIdealState,
-  Popover,
+  PopoverNext,
   Spinner,
   Tag,
 } from '@blueprintjs/core'
@@ -31,6 +31,7 @@ import { ItemTile } from './ItemTile'
 import { NoPlanState, useHasPlan } from './NoPlan'
 import { PeekTrigger } from './Peek'
 import { phoneAreaAtom, usePhoneLayout } from './phoneLayout'
+import { minimalPopover } from './popover'
 import { formatExpectedQuantity, formatTileQuantity } from './quantity'
 import { SynthesisList, planSynthesisList } from './SynthesisList'
 import { SampleTag, ValueTag } from './Value'
@@ -300,9 +301,8 @@ export const FarmList = memo(() => {
         <Navbar.Group align={Alignment.RIGHT}>
           {FarmPlanActions && solved && !synthesisPane ? <FarmPlanActions plan={solved} /> : null}
           {synthesisPane ? null : <DropsViewButton />}
-          <Popover
-            usePortal={true}
-            minimal={true}
+          <PopoverNext
+            {...minimalPopover}
             content={
               <Menu>
                 <FarmLevelButton level={FarmLevel.StarOnly} refresh={refresh} />
@@ -315,7 +315,7 @@ export const FarmList = memo(() => {
                 <FarmLevelButton level={FarmLevel.Finished} refresh={refresh} />
               </Menu>
             }
-            position="bottom-right"
+            placement="bottom-end"
           >
             <Button
               variant="minimal"
@@ -325,7 +325,7 @@ export const FarmList = memo(() => {
             >
               {FarmLevelShortNames[farmLevel].toString()}
             </Button>
-          </Popover>
+          </PopoverNext>
           <Button
             icon={loading ? <Spinner size={16} /> : 'refresh'}
             variant="minimal"
