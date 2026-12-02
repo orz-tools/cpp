@@ -139,7 +139,7 @@ msgstr ""
 msgid "不再需要这里的数据时，可以把它清空，旧版里的数据不受影响。"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1173
+#: src/components/arknights/ModuleMissionPanel.tsx:1177
 msgid "不限关卡 · %d 条"
 msgid_plural "不限关卡 · %d 条"
 msgstr[0] ""
@@ -192,7 +192,7 @@ msgstr ""
 msgid "偏好设置（排除关卡、价值类型等）已一并覆盖，「撤销」不会恢复这一项。"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1343
+#: src/components/arknights/ModuleMissionPanel.tsx:1347
 msgid "做完 %d 条"
 msgid_plural "做完 %d 条"
 msgstr[0] ""
@@ -235,20 +235,20 @@ msgstr ""
 msgid "关卡"
 msgstr ""
 
-#: src/components/FarmList.tsx:240
+#: src/components/FarmList.tsx:241
 msgid "关卡产物显示为图标"
 msgstr ""
 
-#: src/App.tsx:548
-#: src/components/CharacterDossier.tsx:243
+#: src/App.tsx:547
 #: src/components/CharacterDossier.tsx:244
+#: src/components/CharacterDossier.tsx:245
 #: src/components/Importer.tsx:163
 #: src/components/Peek.tsx:137
 #: src/components/Peek.tsx:138
 msgid "关闭"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1348
+#: src/components/arknights/ModuleMissionPanel.tsx:1352
 msgid "其中 %d 次有人还不能做"
 msgid_plural "其中 %d 次有人还不能做"
 msgstr[0] ""
@@ -258,7 +258,7 @@ msgstr[1] ""
 msgid "其他资源"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:293
+#: src/components/arknights/ModuleMissionPanel.tsx:295
 msgid "其余 %d 条也做成了"
 msgid_plural "其余 %d 条也做成了"
 msgstr[0] ""
@@ -272,7 +272,7 @@ msgstr ""
 msgid "写在图顶上，例如博士的名字；不写就没有"
 msgstr ""
 
-#: src/locales.tsx:59
+#: src/locales.tsx:60
 msgid "切换语言失败"
 msgstr ""
 
@@ -321,13 +321,13 @@ msgid "剪贴板里没有文本或文件。"
 msgstr ""
 
 #. %1: ticked missions; %2: runs
-#: src/components/arknights/ModuleMissionPanel.tsx:1404
+#: src/components/arknights/ModuleMissionPanel.tsx:1408
 msgid "勾掉的 %1 条还留在券上，整理后还剩 %2 次"
 msgid_plural "勾掉的 %1 条还留在券上，整理后还剩 %2 次"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1412
+#: src/components/arknights/ModuleMissionPanel.tsx:1416
 msgid "勾掉的 %d 条还留在券上"
 msgid_plural "勾掉的 %d 条还留在券上"
 msgstr[0] ""
@@ -346,7 +346,7 @@ msgstr ""
 msgid "取消"
 msgstr ""
 
-#: src/components/CharacterList.tsx:220
+#: src/components/CharacterList.tsx:221
 msgid "取消选中"
 msgstr ""
 
@@ -445,14 +445,14 @@ msgstr ""
 msgid "复制求解数据"
 msgstr ""
 
-#: src/components/CharacterList.tsx:242
+#: src/components/CharacterList.tsx:243
 msgid "复制角色名"
 msgstr ""
 
 #: src/components/PhoneMore.tsx:131
 #: src/components/PhoneMore.tsx:160
-#: src/components/ThemeMenu.tsx:29
-#: src/components/ThemeMenu.tsx:46
+#: src/components/ThemeMenu.tsx:30
+#: src/components/ThemeMenu.tsx:47
 msgid "外观"
 msgstr ""
 
@@ -490,7 +490,7 @@ msgstr ""
 msgid "导入 MAA「干员识别」数据"
 msgstr ""
 
-#: src/App.tsx:353
+#: src/App.tsx:352
 #: src/components/RetiredGame.tsx:189
 msgid "导入/导出"
 msgstr ""
@@ -547,7 +547,7 @@ msgid "已复制，到旧版里粘贴就好。"
 msgstr ""
 
 #: src/components/arknights/MaaDepotPlan.tsx:60
-#: src/components/CharacterList.tsx:249
+#: src/components/CharacterList.tsx:250
 msgid "已复制「%s」"
 msgstr ""
 
@@ -594,7 +594,7 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. %1: stage code
-#: src/components/arknights/ModuleMissionPanel.tsx:321
+#: src/components/arknights/ModuleMissionPanel.tsx:323
 msgid "已标为完成：%1 的 %2 条"
 msgid_plural "已标为完成：%1 的 %2 条"
 msgstr[0] ""
@@ -657,7 +657,7 @@ msgstr ""
 msgid "总价值"
 msgstr ""
 
-#: src/App.tsx:498
+#: src/App.tsx:497
 msgid "您不妨试试"
 msgstr ""
 
@@ -708,8 +708,8 @@ msgstr ""
 msgid "排列"
 msgstr ""
 
-#: src/App.tsx:67
 #: src/App.tsx:68
+#: src/App.tsx:69
 #: src/components/Importer.tsx:168
 #: src/components/PlanActions.tsx:51
 msgid "撤销"
@@ -746,7 +746,7 @@ msgstr ""
 #: src/components/arknights/ExporterMenuItems.tsx:112
 #: src/components/arknights/ExporterMenuItems.tsx:39
 #: src/components/arknights/MaaDepotPlan.tsx:64
-#: src/components/CharacterList.tsx:255
+#: src/components/CharacterList.tsx:256
 msgid "无法写入剪贴板"
 msgstr ""
 
@@ -790,7 +790,7 @@ msgstr ""
 msgid "明日方舟一图流 干员练度统计数据"
 msgstr ""
 
-#: src/components/InventorySyncer.tsx:308
+#: src/components/InventorySyncer.tsx:309
 msgid "显示全部"
 msgstr ""
 
@@ -810,7 +810,7 @@ msgstr ""
 msgid "暂无可计算来源"
 msgstr ""
 
-#: src/components/CharacterDossier.tsx:238
+#: src/components/CharacterDossier.tsx:239
 #: src/components/PhoneTabBar.tsx:16
 msgid "更多"
 msgstr ""
@@ -862,7 +862,7 @@ msgstr ""
 msgid "构建：%s"
 msgstr ""
 
-#: src/components/CharacterList.tsx:1319
+#: src/components/CharacterList.tsx:1321
 msgid "查看全部干员"
 msgstr ""
 
@@ -874,7 +874,7 @@ msgstr ""
 msgid "查看源码"
 msgstr ""
 
-#: src/components/CharacterList.tsx:1311
+#: src/components/CharacterList.tsx:1313
 msgid "查询失败"
 msgstr ""
 
@@ -882,7 +882,7 @@ msgstr ""
 msgid "标题"
 msgstr ""
 
-#: src/components/Value.tsx:182
+#: src/components/Value.tsx:183
 msgid "样本数"
 msgstr ""
 
@@ -899,7 +899,7 @@ msgstr ""
 msgid "档案 %s 不存在，要新建吗？"
 msgstr ""
 
-#: src/App.tsx:107
+#: src/App.tsx:108
 #: src/components/PhoneMore.tsx:137
 msgid "检查数据更新"
 msgstr ""
@@ -951,7 +951,7 @@ msgid_plural "清空 %d 名干员的计划"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/components/CharacterList.tsx:224
+#: src/components/CharacterList.tsx:225
 #: src/components/ListSelection.tsx:161
 msgid "清除选择"
 msgstr ""
@@ -1004,7 +1004,7 @@ msgstr ""
 msgid "用户数据管理"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1239
+#: src/components/arknights/ModuleMissionPanel.tsx:1243
 msgid "用过的 · %d 张"
 msgid_plural "用过的 · %d 张"
 msgstr[0] ""
@@ -1029,7 +1029,7 @@ msgstr[1] ""
 
 #: src/components/PhoneMore.tsx:125
 #: src/components/PhoneMore.tsx:158
-#: src/locales.tsx:78
+#: src/locales.tsx:79
 msgid "界面语言"
 msgstr ""
 
@@ -1045,7 +1045,7 @@ msgstr ""
 msgid "确定"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:908
+#: src/components/arknights/ModuleMissionPanel.tsx:912
 msgid "等 %d 条"
 msgid_plural "等 %d 条"
 msgstr[0] ""
@@ -1090,7 +1090,7 @@ msgstr ""
 msgid "角色内排序"
 msgstr ""
 
-#: src/components/CharacterList.tsx:211
+#: src/components/CharacterList.tsx:212
 msgid "角色计划排序"
 msgstr ""
 
@@ -1158,11 +1158,11 @@ msgstr ""
 msgid "返回"
 msgstr ""
 
-#: src/App.tsx:491
+#: src/App.tsx:490
 msgid "返回主页"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1203
+#: src/components/arknights/ModuleMissionPanel.tsx:1207
 msgid "还不能做 · %d 条"
 msgid_plural "还不能做 · %d 条"
 msgstr[0] ""
@@ -1174,8 +1174,8 @@ msgid_plural "还剩 %d 天"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1334
-#: src/components/arknights/ModuleMissionPanel.tsx:1693
+#: src/components/arknights/ModuleMissionPanel.tsx:1338
+#: src/components/arknights/ModuleMissionPanel.tsx:1697
 msgid "还剩 %d 次作战"
 msgid_plural "还剩 %d 次作战"
 msgstr[0] ""
@@ -1193,23 +1193,23 @@ msgstr ""
 msgid "还没有计划"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:487
-#: src/components/arknights/ModuleMissionPanel.tsx:641
-#: src/components/arknights/ModuleMissionPanel.tsx:749
+#: src/components/arknights/ModuleMissionPanel.tsx:489
+#: src/components/arknights/ModuleMissionPanel.tsx:640
+#: src/components/arknights/ModuleMissionPanel.tsx:753
 msgid "还能带 %d 位"
 msgid_plural "还能带 %d 位"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1536
-#: src/components/arknights/ModuleMissionPanel.tsx:518
-#: src/components/arknights/ModuleMissionPanel.tsx:767
+#: src/components/arknights/ModuleMissionPanel.tsx:1540
+#: src/components/arknights/ModuleMissionPanel.tsx:520
+#: src/components/arknights/ModuleMissionPanel.tsx:771
 msgid "还能编入 %d 位"
 msgid_plural "还能编入 %d 位"
 msgstr[0] ""
 msgstr[1] ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1564
+#: src/components/arknights/ModuleMissionPanel.tsx:1568
 msgid "这一关还有 %d 次："
 msgid_plural "这一关还有 %d 次："
 msgstr[0] ""
@@ -1273,7 +1273,7 @@ msgstr ""
 msgid "这是 Closure++ 的 %s 用户数据，不能导入到当前游戏。"
 msgstr ""
 
-#: src/components/CharacterList.tsx:220
+#: src/components/CharacterList.tsx:221
 msgid "选中"
 msgstr ""
 
@@ -1282,7 +1282,7 @@ msgid "选中的"
 msgstr ""
 
 #. %d: number
-#: src/components/CharacterList.tsx:204
+#: src/components/CharacterList.tsx:205
 msgid "选中的 %d 名干员"
 msgid_plural "选中的 %d 名干员"
 msgstr[0] ""
@@ -1307,11 +1307,11 @@ msgstr ""
 msgid "配色"
 msgstr ""
 
-#: src/App.tsx:79
+#: src/App.tsx:80
 msgid "重做"
 msgstr ""
 
-#: src/App.tsx:100
+#: src/App.tsx:101
 #: src/components/PhoneMore.tsx:138
 msgid "重新下载数据"
 msgstr ""
@@ -2934,7 +2934,7 @@ msgid "新增"
 msgstr ""
 
 #. %s: character name
-#: src/components/CharacterDossier.tsx:198
+#: src/components/CharacterDossier.tsx:199
 msgctxt "character dossier"
 msgid "%s 的档案"
 msgstr ""
@@ -3009,7 +3009,7 @@ msgctxt "dossier section"
 msgid "特勤任务"
 msgstr ""
 
-#: src/components/CharacterDossier.tsx:37
+#: src/components/CharacterDossier.tsx:38
 msgctxt "dossier section"
 msgid "练度"
 msgstr ""
@@ -3029,7 +3029,7 @@ msgctxt "error context"
 msgid "初始化失败"
 msgstr ""
 
-#: src/components/FarmList.tsx:267
+#: src/components/FarmList.tsx:268
 msgctxt "error context"
 msgid "刷本规划时遇到问题"
 msgstr ""
@@ -3066,7 +3066,7 @@ msgctxt "error context"
 msgid "读取文件时遇到问题"
 msgstr ""
 
-#: src/App.tsx:478
+#: src/App.tsx:477
 msgctxt "error context"
 msgid "遇到错误"
 msgstr ""
@@ -3101,22 +3101,22 @@ msgctxt "full name"
 msgid "计划 (以毕业为目标)"
 msgstr ""
 
-#: src/components/CharacterList.tsx:619
+#: src/components/CharacterList.tsx:622
 msgctxt "holding filter"
 msgid "可练"
 msgstr ""
 
-#: src/components/CharacterList.tsx:620
+#: src/components/CharacterList.tsx:623
 msgctxt "holding filter"
 msgid "已持有、还没练完的干员"
 msgstr ""
 
-#: src/components/CharacterList.tsx:628
+#: src/components/CharacterList.tsx:631
 msgctxt "holding filter"
 msgid "缺席"
 msgstr ""
 
-#: src/components/CharacterList.tsx:629
+#: src/components/CharacterList.tsx:632
 msgctxt "holding filter"
 msgid "还没有持有的干员"
 msgstr ""
@@ -3221,53 +3221,53 @@ msgstr ""
 #: src/components/arknights/importHooks.ts:158
 #: src/components/arknights/importHooks.ts:167
 #: src/components/arknights/importHooks.ts:92
-#: src/components/arknights/ModuleMissionPanel.tsx:462
+#: src/components/arknights/ModuleMissionPanel.tsx:464
 #: src/components/arknights/voucherText.tsx:31
-#: src/components/CharacterList.tsx:714
-#: src/components/queryEditor/VisualEditor.tsx:348
+#: src/components/CharacterList.tsx:717
+#: src/components/queryEditor/VisualEditor.tsx:349
 #: src/pkg/cpp-arknights/moduleMissions.ts:1015
 msgctxt "list separator"
 msgid "、"
 msgstr ""
 
 #. loading data objects, %s: names of pending data objects
-#: src/App.tsx:379
+#: src/App.tsx:378
 msgctxt "loading status"
 msgid "仍在加载 %s 中…"
 msgstr ""
 
 #. initial
-#: src/App.tsx:387
+#: src/App.tsx:386
 msgctxt "loading status"
 msgid "别急…"
 msgstr ""
 
 #. loading hero line 1, %s: Product Name (Closure++)
-#: src/App.tsx:415
+#: src/App.tsx:414
 msgctxt "loading status"
 msgid "我们正在准备您的 %s"
 msgstr ""
 
 #. loaded data objects
-#: src/App.tsx:386
+#: src/App.tsx:385
 msgctxt "loading status"
 msgid "收拾中…"
 msgstr ""
 
 #. joke text
-#: src/App.tsx:413
+#: src/App.tsx:412
 msgctxt "loading status"
 msgid "海记忆体知己，天涯霍位元人"
 msgstr ""
 
 #. loading hero line 2
-#: src/App.tsx:422
+#: src/App.tsx:421
 msgctxt "loading status"
 msgid "请稍候"
 msgstr ""
 
 #. done
-#: src/App.tsx:377
+#: src/App.tsx:376
 msgctxt "loading status"
 msgid "马上就好…"
 msgstr ""
@@ -3295,7 +3295,7 @@ msgid "重试"
 msgstr ""
 
 #. %1: stage code; %2: run number
-#: src/components/arknights/ModuleMissionPanel.tsx:181
+#: src/components/arknights/ModuleMissionPanel.tsx:183
 msgctxt "module mission"
 msgid "%1 第 %2 次"
 msgstr ""
@@ -3312,10 +3312,10 @@ msgctxt "module mission"
 msgid "%1，至多 %2 名"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1338
-#: src/components/arknights/ModuleMissionPanel.tsx:1552
-#: src/components/arknights/ModuleMissionPanel.tsx:1697
-#: src/components/arknights/ModuleMissionPanel.tsx:393
+#: src/components/arknights/ModuleMissionPanel.tsx:1342
+#: src/components/arknights/ModuleMissionPanel.tsx:1556
+#: src/components/arknights/ModuleMissionPanel.tsx:1701
+#: src/components/arknights/ModuleMissionPanel.tsx:395
 msgctxt "module mission"
 msgid "%d 理智"
 msgstr ""
@@ -3326,12 +3326,12 @@ msgctxt "module mission"
 msgid "%s 这一次还能做"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:848
+#: src/components/arknights/ModuleMissionPanel.tsx:852
 msgctxt "module mission"
 msgid "不带%s了"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1381
+#: src/components/arknights/ModuleMissionPanel.tsx:1385
 msgctxt "module mission"
 msgid "不按星级筛"
 msgstr ""
@@ -3353,28 +3353,28 @@ msgctxt "module mission"
 msgid "不编入其他人"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1533
-#: src/components/arknights/ModuleMissionPanel.tsx:514
+#: src/components/arknights/ModuleMissionPanel.tsx:1537
+#: src/components/arknights/ModuleMissionPanel.tsx:516
 msgctxt "module mission"
 msgid "不能再编入别人"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:454
+#: src/components/arknights/ModuleMissionPanel.tsx:456
 msgctxt "module mission"
 msgid "不能编入%s"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1707
+#: src/components/arknights/ModuleMissionPanel.tsx:1711
 msgctxt "module mission"
 msgid "不限关卡任务做完"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:883
+#: src/components/arknights/ModuleMissionPanel.tsx:887
 msgctxt "module mission"
 msgid "专精 %s"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1613
+#: src/components/arknights/ModuleMissionPanel.tsx:1617
 msgctxt "module mission"
 msgid "任务"
 msgstr ""
@@ -3391,18 +3391,18 @@ msgctxt "module mission"
 msgid "使用 %1 次「%2」"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1703
+#: src/components/arknights/ModuleMissionPanel.tsx:1707
 msgctxt "module mission"
 msgid "关卡任务做完"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1330
-#: src/components/arknights/ModuleMissionPanel.tsx:1440
+#: src/components/arknights/ModuleMissionPanel.tsx:1334
+#: src/components/arknights/ModuleMissionPanel.tsx:1444
 msgctxt "module mission"
 msgid "关卡任务都做完了"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:834
+#: src/components/arknights/ModuleMissionPanel.tsx:838
 msgctxt "module mission"
 msgid "其他 · %d"
 msgstr ""
@@ -3430,28 +3430,28 @@ msgctxt "module mission"
 msgid "其他人至多部署 %d 位"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1306
+#: src/components/arknights/ModuleMissionPanel.tsx:1310
 msgctxt "module mission"
 msgid "只看 %d 星干员的模组"
 msgstr ""
 
 #. %1: class; %2: a number
-#: src/components/arknights/ModuleMissionPanel.tsx:801
+#: src/components/arknights/ModuleMissionPanel.tsx:805
 msgctxt "module mission"
 msgid "只看%1（%2 位）"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:461
+#: src/components/arknights/ModuleMissionPanel.tsx:463
 msgctxt "module mission"
 msgid "只能 %d★"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:459
+#: src/components/arknights/ModuleMissionPanel.tsx:461
 msgctxt "module mission"
 msgid "只能近战位"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:460
+#: src/components/arknights/ModuleMissionPanel.tsx:462
 msgctxt "module mission"
 msgid "只能远程位"
 msgstr ""
@@ -3466,7 +3466,7 @@ msgctxt "module mission"
 msgid "在侧栏里看"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1364
+#: src/components/arknights/ModuleMissionPanel.tsx:1368
 msgctxt "module mission"
 msgid "在干员的培养目标里把模组设到 1 级以上，它的任务就会列在这里。"
 msgstr ""
@@ -3476,13 +3476,13 @@ msgctxt "module mission"
 msgid "在档案里看模组任务"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1610
+#: src/components/arknights/ModuleMissionPanel.tsx:1614
 msgctxt "module mission"
 msgid "完成"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1130
-#: src/components/arknights/ModuleMissionPanel.tsx:1141
+#: src/components/arknights/ModuleMissionPanel.tsx:1134
+#: src/components/arknights/ModuleMissionPanel.tsx:1145
 msgctxt "module mission"
 msgid "已完成"
 msgstr ""
@@ -3492,24 +3492,24 @@ msgctxt "module mission"
 msgid "已解锁，任务已完成"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:877
+#: src/components/arknights/ModuleMissionPanel.tsx:881
 msgctxt "module mission"
 msgid "带上%s"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:772
+#: src/components/arknights/ModuleMissionPanel.tsx:776
 msgctxt "module mission"
 msgid "带上了"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1664
-#: src/components/arknights/ModuleMissionPanel.tsx:429
-#: src/components/arknights/ModuleMissionPanel.tsx:984
+#: src/components/arknights/ModuleMissionPanel.tsx:1668
+#: src/components/arknights/ModuleMissionPanel.tsx:431
+#: src/components/arknights/ModuleMissionPanel.tsx:988
 msgctxt "module mission"
 msgid "带上的"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1611
+#: src/components/arknights/ModuleMissionPanel.tsx:1615
 msgctxt "module mission"
 msgid "干员"
 msgstr ""
@@ -3519,38 +3519,38 @@ msgctxt "module mission"
 msgid "所有干员不被击倒"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:291
+#: src/components/arknights/ModuleMissionPanel.tsx:293
 msgctxt "module mission"
 msgid "打完了"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:783
+#: src/components/arknights/ModuleMissionPanel.tsx:787
 msgctxt "module mission"
 msgid "排序"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:699
+#: src/components/arknights/ModuleMissionPanel.tsx:703
 msgctxt "module mission"
 msgid "推荐"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:325
+#: src/components/arknights/ModuleMissionPanel.tsx:327
 msgctxt "module mission"
 msgid "撤销"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:292
+#: src/components/arknights/ModuleMissionPanel.tsx:294
 msgctxt "module mission"
 msgid "放进用过的"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1418
+#: src/components/arknights/ModuleMissionPanel.tsx:1422
 msgctxt "module mission"
 msgid "整理"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:128
-#: src/components/arknights/ModuleMissionPanel.tsx:137
+#: src/components/arknights/ModuleMissionPanel.tsx:130
+#: src/components/arknights/ModuleMissionPanel.tsx:139
 msgctxt "module mission"
 msgid "未持有"
 msgstr ""
@@ -3592,23 +3592,23 @@ msgctxt "module mission"
 msgid "本人歼灭%s"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1612
+#: src/components/arknights/ModuleMissionPanel.tsx:1616
 msgctxt "module mission"
 msgid "模组"
 msgstr ""
 
 #. %1: stage code; %2: run number
-#: src/components/arknights/ModuleMissionPanel.tsx:170
+#: src/components/arknights/ModuleMissionPanel.tsx:172
 msgctxt "module mission"
 msgid "模组任务 · %1 第 %2 次"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:174
+#: src/components/arknights/ModuleMissionPanel.tsx:176
 msgctxt "module mission"
 msgid "模组任务 · %s"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:375
+#: src/components/arknights/ModuleMissionPanel.tsx:377
 msgctxt "module mission"
 msgid "模组已解锁"
 msgstr ""
@@ -3648,23 +3648,23 @@ msgctxt "module mission"
 msgid "每场至少释放 %1 次「%2」，共 %3 场"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1712
+#: src/components/arknights/ModuleMissionPanel.tsx:1716
 msgctxt "module mission"
 msgid "点左边的券，看这一次带谁"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1367
+#: src/components/arknights/ModuleMissionPanel.tsx:1371
 msgctxt "module mission"
 msgid "看任务已开放的"
 msgstr ""
 
 #. %1, %2: numbers
-#: src/components/arknights/ModuleMissionPanel.tsx:1553
+#: src/components/arknights/ModuleMissionPanel.tsx:1557
 msgctxt "module mission"
 msgid "第 %1 次，共 %2 次"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1571
+#: src/components/arknights/ModuleMissionPanel.tsx:1575
 msgctxt "module mission"
 msgid "第 %d 次"
 msgstr ""
@@ -3674,12 +3674,12 @@ msgctxt "module mission"
 msgid "第一个部署，全程不撤退"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:881
+#: src/components/arknights/ModuleMissionPanel.tsx:885
 msgctxt "module mission"
 msgid "精二 %d"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:129
+#: src/components/arknights/ModuleMissionPanel.tsx:131
 msgctxt "module mission"
 msgid "精二 %d 级后才算"
 msgstr ""
@@ -3700,27 +3700,27 @@ msgctxt "module mission"
 msgid "累计释放 %1 次「%2」"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:701
+#: src/components/arknights/ModuleMissionPanel.tsx:705
 msgctxt "module mission"
 msgid "练度低的在前"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:700
+#: src/components/arknights/ModuleMissionPanel.tsx:704
 msgctxt "module mission"
 msgid "练度高的在前"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1294
+#: src/components/arknights/ModuleMissionPanel.tsx:1298
 msgctxt "module mission"
 msgid "范围"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1363
+#: src/components/arknights/ModuleMissionPanel.tsx:1367
 msgctxt "module mission"
 msgid "计划里没有要解锁的模组"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:826
+#: src/components/arknights/ModuleMissionPanel.tsx:830
 msgctxt "module mission"
 msgid "计划里的 · %d"
 msgstr ""
@@ -3735,17 +3735,17 @@ msgctxt "module mission"
 msgid "近战位和远程位"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1377
+#: src/components/arknights/ModuleMissionPanel.tsx:1381
 msgctxt "module mission"
 msgid "这一档里没有模组"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1606
+#: src/components/arknights/ModuleMissionPanel.tsx:1610
 msgctxt "module mission"
 msgid "这一次的任务"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:932
+#: src/components/arknights/ModuleMissionPanel.tsx:936
 msgctxt "module mission"
 msgid "这条任务的条件我们还不认识，只能单独算一次"
 msgstr ""
@@ -3755,53 +3755,53 @@ msgctxt "module mission"
 msgid "远程位"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:925
+#: src/components/arknights/ModuleMissionPanel.tsx:929
 msgctxt "module mission"
 msgid "都要歼灭%s，数量可能不够分"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:138
+#: src/components/arknights/ModuleMissionPanel.tsx:140
 msgctxt "module mission"
 msgid "需精二 %d"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1491
-#: src/components/arknights/ModuleMissionPanel.tsx:966
+#: src/components/arknights/ModuleMissionPanel.tsx:1495
+#: src/components/arknights/ModuleMissionPanel.tsx:970
 msgctxt "module mission"
 msgid "顺带"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:74
+#: src/components/arknights/ModuleMissionPanel.tsx:76
 msgctxt "module mission scope"
 msgid "任务已开放"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1285
+#: src/components/arknights/ModuleMissionPanel.tsx:1289
 msgctxt "module mission scope"
 msgid "含已完成"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:78
+#: src/components/arknights/ModuleMissionPanel.tsx:80
 msgctxt "module mission scope"
 msgid "所有任务"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:76
+#: src/components/arknights/ModuleMissionPanel.tsx:78
 msgctxt "module mission scope"
 msgid "所有已有干员"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:77
+#: src/components/arknights/ModuleMissionPanel.tsx:79
 msgctxt "module mission scope"
 msgid "所有干员"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:75
+#: src/components/arknights/ModuleMissionPanel.tsx:77
 msgctxt "module mission scope"
 msgid "所有精二"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:73
+#: src/components/arknights/ModuleMissionPanel.tsx:75
 msgctxt "module mission scope"
 msgid "计划内"
 msgstr ""
@@ -3876,7 +3876,7 @@ msgctxt "option"
 msgid "缩写大数"
 msgstr ""
 
-#: src/components/Peek.tsx:321
+#: src/components/Peek.tsx:322
 msgctxt "peek card"
 msgid "全部关闭"
 msgstr ""
@@ -3937,7 +3937,7 @@ msgctxt "peek card"
 msgid "钉住"
 msgstr ""
 
-#: src/components/Peek.tsx:315
+#: src/components/Peek.tsx:316
 msgctxt "peek card"
 msgid "钉住的卡片"
 msgstr ""
@@ -4147,20 +4147,20 @@ msgctxt "predefined query"
 msgid "精二直升价值（全部）"
 msgstr ""
 
-#: src/components/CharacterList.tsx:882
-#: src/components/queryEditor/QueryEditor.tsx:83
+#: src/components/CharacterList.tsx:885
+#: src/components/queryEditor/QueryEditor.tsx:84
 msgctxt "predefined view name"
 msgid "全部"
 msgstr ""
 
-#: src/components/CharacterList.tsx:875
-#: src/components/queryEditor/QueryEditor.tsx:81
+#: src/components/CharacterList.tsx:878
+#: src/components/queryEditor/QueryEditor.tsx:82
 msgctxt "predefined view name"
 msgid "常看"
 msgstr ""
 
-#: src/components/CharacterList.tsx:889
-#: src/components/queryEditor/QueryEditor.tsx:85
+#: src/components/CharacterList.tsx:892
+#: src/components/queryEditor/QueryEditor.tsx:86
 msgctxt "predefined view name"
 msgid "计划"
 msgstr ""
@@ -4180,101 +4180,101 @@ msgctxt "query editor"
 msgid "「%1」只在「每行：%2」时可用。改回%2，或删掉这一条。"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:298
+#: src/components/queryEditor/VisualEditor.tsx:299
 msgctxt "query editor"
 msgid "「%s」的值"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:382
 #: src/components/queryEditor/VisualEditor.tsx:383
+#: src/components/queryEditor/VisualEditor.tsx:384
 msgctxt "query editor"
 msgid "上移"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:390
 #: src/components/queryEditor/VisualEditor.tsx:391
+#: src/components/queryEditor/VisualEditor.tsx:392
 msgctxt "query editor"
 msgid "下移"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:177
+#: src/components/queryEditor/VisualEditor.tsx:178
 msgctxt "query editor"
 msgid "以下条件"
 msgstr ""
 
 #: src/components/queryEditor/NameDialog.tsx:42
-#: src/components/queryEditor/QueryEditor.tsx:355
+#: src/components/queryEditor/QueryEditor.tsx:356
 msgctxt "query editor"
 msgid "保存"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:339
+#: src/components/queryEditor/QueryEditor.tsx:340
 msgctxt "query editor"
 msgid "先修好 JSON 再切换"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:406
-#: src/components/queryEditor/QueryEditor.tsx:407
+#: src/components/queryEditor/QueryEditor.tsx:410
+#: src/components/queryEditor/QueryEditor.tsx:411
 msgctxt "query editor"
 msgid "关闭"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:167
+#: src/components/queryEditor/VisualEditor.tsx:168
 msgctxt "query editor"
 msgid "分组方式"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:434
+#: src/components/queryEditor/QueryEditor.tsx:438
 msgctxt "query editor"
 msgid "列表仍显示上一次的有效结果。切回「可视化」前需要先修好。"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:257
+#: src/components/queryEditor/QueryEditor.tsx:258
 msgctxt "query editor"
 msgid "删除"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:253
+#: src/components/queryEditor/QueryEditor.tsx:254
 msgctxt "query editor"
 msgid "删除…"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:256
+#: src/components/queryEditor/QueryEditor.tsx:257
 msgctxt "query editor"
 msgid "删除过滤器「%s」？"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:320
 #: src/components/queryEditor/VisualEditor.tsx:321
-#: src/components/queryEditor/VisualEditor.tsx:398
+#: src/components/queryEditor/VisualEditor.tsx:322
 #: src/components/queryEditor/VisualEditor.tsx:399
+#: src/components/queryEditor/VisualEditor.tsx:400
 msgctxt "query editor"
 msgid "删除这一条"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:183
 #: src/components/queryEditor/VisualEditor.tsx:184
+#: src/components/queryEditor/VisualEditor.tsx:185
 msgctxt "query editor"
 msgid "删除这个条件组"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:374
+#: src/components/queryEditor/VisualEditor.tsx:375
 msgctxt "query editor"
 msgid "升序"
 msgstr ""
 
 #: src/components/queryEditor/NameDialog.tsx:41
-#: src/components/queryEditor/QueryEditor.tsx:443
+#: src/components/queryEditor/QueryEditor.tsx:447
 msgctxt "query editor"
 msgid "取消"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:371
+#: src/components/queryEditor/QueryEditor.tsx:373
 msgctxt "query editor"
 msgid "另存为…"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:348
+#: src/components/queryEditor/QueryEditor.tsx:349
 msgctxt "query editor"
 msgid "可视化"
 msgstr ""
@@ -4284,110 +4284,110 @@ msgctxt "query editor"
 msgid "名称"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:324
+#: src/components/queryEditor/QueryEditor.tsx:325
 msgctxt "query editor"
 msgid "基于「%s」· 未保存"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:114
+#: src/components/queryEditor/VisualEditor.tsx:115
 msgctxt "query editor"
 msgid "字段"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:311
+#: src/components/queryEditor/QueryEditor.tsx:312
 msgctxt "query editor"
 msgid "已修改"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:315
+#: src/components/queryEditor/QueryEditor.tsx:316
 msgctxt "query editor"
 msgid "已自定义"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:68
+#: src/components/queryEditor/VisualEditor.tsx:69
 msgctxt "query editor"
 msgid "干员"
 msgstr ""
 
-#: src/components/queryEditor/ValueInput.tsx:212
+#: src/components/queryEditor/ValueInput.tsx:213
 msgctxt "query editor"
 msgid "忽略大小写"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:276
+#: src/components/queryEditor/QueryEditor.tsx:277
 msgctxt "query editor"
 msgid "恢复默认"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:272
+#: src/components/queryEditor/QueryEditor.tsx:273
 msgctxt "query editor"
 msgid "恢复默认…"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:275
+#: src/components/queryEditor/QueryEditor.tsx:276
 msgctxt "query editor"
 msgid "把「常看」恢复为默认条件？自定义的版本会被删除。"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:78
+#: src/components/queryEditor/VisualEditor.tsx:79
 msgctxt "query editor"
 msgid "排序"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:370
+#: src/components/queryEditor/VisualEditor.tsx:371
 msgctxt "query editor"
 msgid "排序方向"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:203
+#: src/components/queryEditor/QueryEditor.tsx:204
 msgctxt "query editor"
 msgid "放弃"
+msgstr ""
+
+#: src/components/queryEditor/QueryEditor.tsx:210
+#: src/components/queryEditor/QueryEditor.tsx:296
+msgctxt "query editor"
+msgid "放弃修改"
 msgstr ""
 
 #: src/components/queryEditor/QueryEditor.tsx:209
 #: src/components/queryEditor/QueryEditor.tsx:295
 msgctxt "query editor"
-msgid "放弃修改"
-msgstr ""
-
-#: src/components/queryEditor/QueryEditor.tsx:208
-#: src/components/queryEditor/QueryEditor.tsx:294
-msgctxt "query editor"
 msgid "放弃对「%s」的修改？"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:291
+#: src/components/queryEditor/QueryEditor.tsx:292
 msgctxt "query editor"
 msgid "放弃更改…"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:202
+#: src/components/queryEditor/QueryEditor.tsx:203
 msgctxt "query editor"
 msgid "放弃这个自定义查询，回到「全部」？"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:398
-#: src/components/queryEditor/QueryEditor.tsx:399
+#: src/components/queryEditor/QueryEditor.tsx:402
+#: src/components/queryEditor/QueryEditor.tsx:403
 msgctxt "query editor"
 msgid "更多操作"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:435
+#: src/components/queryEditor/QueryEditor.tsx:439
 msgctxt "query editor"
 msgid "有无效条件，列表仍显示上一次的有效结果。"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:325
+#: src/components/queryEditor/QueryEditor.tsx:326
 msgctxt "query editor"
 msgid "未保存"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:346
+#: src/components/queryEditor/VisualEditor.tsx:347
 msgctxt "query editor"
 msgid "未设置时按默认排序：%s"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:75
+#: src/components/queryEditor/VisualEditor.tsx:76
 msgctxt "query editor"
 msgid "条件"
 msgstr ""
@@ -4407,8 +4407,8 @@ msgctxt "query editor"
 msgid "正则表达式写错了。检查括号与转义。"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:61
-#: src/components/queryEditor/VisualEditor.tsx:64
+#: src/components/queryEditor/VisualEditor.tsx:62
+#: src/components/queryEditor/VisualEditor.tsx:65
 msgctxt "query editor"
 msgid "每行"
 msgstr ""
@@ -4418,12 +4418,12 @@ msgctxt "query editor"
 msgid "没有「%1」这个字段。换一个字段，或删掉这一条。"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:476
+#: src/components/queryEditor/VisualEditor.tsx:477
 msgctxt "query editor"
 msgid "添加列…"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:165
+#: src/components/queryEditor/VisualEditor.tsx:166
 msgctxt "query editor"
 msgid "满足"
 msgstr ""
@@ -4433,22 +4433,22 @@ msgctxt "query editor"
 msgid "第 %1 行第 %2 列：%3"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:341
+#: src/components/queryEditor/QueryEditor.tsx:342
 msgctxt "query editor"
 msgid "编辑方式"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:320
+#: src/components/queryEditor/QueryEditor.tsx:321
 msgctxt "query editor"
 msgid "自定义查询"
 msgstr ""
 
-#: src/components/queryEditor/ValueInput.tsx:43
+#: src/components/queryEditor/ValueInput.tsx:44
 msgctxt "query editor"
 msgid "输入后回车添加"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:277
+#: src/components/queryEditor/VisualEditor.tsx:278
 msgctxt "query editor"
 msgid "运算符"
 msgstr ""
@@ -4458,43 +4458,43 @@ msgctxt "query editor"
 msgid "这一条的值不是「%1」能比较的类型。重新填写值。"
 msgstr ""
 
-#: src/components/queryEditor/ValueInput.tsx:129
+#: src/components/queryEditor/ValueInput.tsx:130
 msgctxt "query editor"
 msgid "选择…"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:245
+#: src/components/queryEditor/QueryEditor.tsx:246
 msgctxt "query editor"
 msgid "重命名…"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:440
-#: src/components/queryEditor/VisualEditor.tsx:81
+#: src/components/queryEditor/VisualEditor.tsx:441
+#: src/components/queryEditor/VisualEditor.tsx:82
 msgctxt "query editor"
 msgid "附加列"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:375
+#: src/components/queryEditor/VisualEditor.tsx:376
 msgctxt "query editor"
 msgid "降序"
 msgstr ""
 
-#: src/components/queryEditor/QueryEditor.tsx:315
+#: src/components/queryEditor/QueryEditor.tsx:316
 msgctxt "query editor"
 msgid "默认"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:416
+#: src/components/queryEditor/VisualEditor.tsx:417
 msgctxt "query editor add"
 msgid "排序依据"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:212
+#: src/components/queryEditor/VisualEditor.tsx:213
 msgctxt "query editor add"
 msgid "条件"
 msgstr ""
 
-#: src/components/queryEditor/VisualEditor.tsx:218
+#: src/components/queryEditor/VisualEditor.tsx:219
 msgctxt "query editor add"
 msgid "条件组"
 msgstr ""
@@ -4770,8 +4770,8 @@ msgctxt "query menu"
 msgid "全部 4–6 星干员的技能"
 msgstr ""
 
-#: src/components/CharacterList.tsx:1066
-#: src/components/CharacterList.tsx:1067
+#: src/components/CharacterList.tsx:1068
+#: src/components/CharacterList.tsx:1069
 msgctxt "query menu"
 msgid "关闭编辑"
 msgstr ""
@@ -4781,7 +4781,7 @@ msgctxt "query menu"
 msgid "养成成本"
 msgstr ""
 
-#: src/components/CharacterList.tsx:962
+#: src/components/CharacterList.tsx:965
 msgctxt "query menu"
 msgid "只列出还没练到的"
 msgstr ""
@@ -4821,7 +4821,7 @@ msgctxt "query menu"
 msgid "已持有的干员的全部基建技能，含已解锁的"
 msgstr ""
 
-#: src/components/CharacterList.tsx:1007
+#: src/components/CharacterList.tsx:1009
 msgctxt "query menu"
 msgid "我的过滤器"
 msgstr ""
@@ -4831,8 +4831,8 @@ msgctxt "query menu"
 msgid "所有干员的全部基建技能，含没持有的和已解锁的"
 msgstr ""
 
-#: src/components/CharacterList.tsx:1058
-#: src/components/CharacterList.tsx:1059
+#: src/components/CharacterList.tsx:1060
+#: src/components/CharacterList.tsx:1061
 msgctxt "query menu"
 msgid "更多视图"
 msgstr ""
@@ -4842,8 +4842,8 @@ msgctxt "query menu"
 msgid "练度统计"
 msgstr ""
 
-#: src/components/CharacterList.tsx:1066
-#: src/components/CharacterList.tsx:1067
+#: src/components/CharacterList.tsx:1068
+#: src/components/CharacterList.tsx:1069
 msgctxt "query menu"
 msgid "编辑过滤条件"
 msgstr ""
@@ -4909,14 +4909,14 @@ msgctxt "query value"
 msgid "专精 %d"
 msgstr ""
 
-#: src/components/CharacterList.tsx:711
-#: src/components/queryEditor/VisualEditor.tsx:266
+#: src/components/CharacterList.tsx:714
+#: src/components/queryEditor/VisualEditor.tsx:267
 msgctxt "query value"
 msgid "否"
 msgstr ""
 
-#: src/components/CharacterList.tsx:711
-#: src/components/queryEditor/VisualEditor.tsx:265
+#: src/components/CharacterList.tsx:714
+#: src/components/queryEditor/VisualEditor.tsx:266
 msgctxt "query value"
 msgid "是"
 msgstr ""
@@ -5062,12 +5062,12 @@ msgctxt "sidebar panel"
 msgid "时装"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1764
+#: src/components/arknights/ModuleMissionPanel.tsx:1768
 msgctxt "sidebar panel"
 msgid "模组"
 msgstr ""
 
-#: src/components/arknights/ModuleMissionPanel.tsx:1765
+#: src/components/arknights/ModuleMissionPanel.tsx:1769
 msgctxt "sidebar panel"
 msgid "模组任务"
 msgstr ""
@@ -5752,17 +5752,17 @@ msgctxt "status editor"
 msgid "要改的练度"
 msgstr ""
 
-#: src/components/ThemeMenu.tsx:17
+#: src/components/ThemeMenu.tsx:18
 msgctxt "theme"
 msgid "浅色"
 msgstr ""
 
-#: src/components/ThemeMenu.tsx:19
+#: src/components/ThemeMenu.tsx:20
 msgctxt "theme"
 msgid "深色"
 msgstr ""
 
-#: src/components/ThemeMenu.tsx:15
+#: src/components/ThemeMenu.tsx:16
 msgctxt "theme"
 msgid "跟随系统"
 msgstr ""
@@ -5852,7 +5852,7 @@ msgctxt "training cost"
 msgid "最多：从精零 1 级用时能省的；条上浅蓝的那段是已经练掉的。"
 msgstr ""
 
-#: src/components/CharacterList.tsx:905
+#: src/components/CharacterList.tsx:908
 msgctxt "training cost"
 msgid "列表里这些干员一共花了多少"
 msgstr ""
@@ -6031,7 +6031,7 @@ msgctxt "value config"
 msgid "1 表示按 CE-6 的理智折算"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:102
+#: src/components/arknights/ValueConfigMenu.tsx:103
 msgctxt "value config"
 msgid "不需要"
 msgstr ""
@@ -6041,7 +6041,7 @@ msgctxt "value config"
 msgid "不需要（0）"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:212
+#: src/components/arknights/ValueConfigMenu.tsx:213
 msgctxt "value config"
 msgid "主线"
 msgstr ""
@@ -6051,7 +6051,7 @@ msgctxt "value config"
 msgid "价值"
 msgstr ""
 
-#: src/components/Value.tsx:283
+#: src/components/Value.tsx:284
 msgctxt "value config"
 msgid "价值计算"
 msgstr ""
@@ -6061,7 +6061,7 @@ msgctxt "value config"
 msgid "价值计算失败"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:196
+#: src/components/arknights/ValueConfigMenu.tsx:197
 msgctxt "value config"
 msgid "价值计算设置"
 msgstr ""
@@ -6087,7 +6087,7 @@ msgctxt "value config"
 msgid "加工站副产物提升量"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:214
+#: src/components/arknights/ValueConfigMenu.tsx:215
 msgctxt "value config"
 msgid "含开放活动"
 msgstr ""
@@ -6102,22 +6102,22 @@ msgctxt "value config"
 msgid "均分"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:81
+#: src/components/arknights/ValueConfigMenu.tsx:82
 msgctxt "value config"
 msgid "基建材料"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:202
+#: src/components/arknights/ValueConfigMenu.tsx:203
 msgctxt "value config"
 msgid "定价关卡"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:204
+#: src/components/arknights/ValueConfigMenu.tsx:205
 msgctxt "value config"
 msgid "定价范围"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:213
+#: src/components/arknights/ValueConfigMenu.tsx:214
 msgctxt "value config"
 msgid "常驻"
 msgstr ""
@@ -6132,12 +6132,12 @@ msgctxt "value config"
 msgid "恢复默认"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:77
+#: src/components/arknights/ValueConfigMenu.tsx:78
 msgctxt "value config"
 msgid "技巧概要 卷1→卷2"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:79
+#: src/components/arknights/ValueConfigMenu.tsx:80
 msgctxt "value config"
 msgid "技巧概要 卷2→卷3"
 msgstr ""
@@ -6147,7 +6147,7 @@ msgctxt "value config"
 msgid "按 CE-6 定价（1）"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:92
+#: src/components/arknights/ValueConfigMenu.tsx:93
 msgctxt "value config"
 msgid "按 LS-6 定价"
 msgstr ""
@@ -6157,7 +6157,7 @@ msgctxt "value config"
 msgid "掉落样本少于此数的关卡不参与定价"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:216
+#: src/components/arknights/ValueConfigMenu.tsx:217
 msgctxt "value config"
 msgid "排除的关卡"
 msgstr ""
@@ -6172,22 +6172,22 @@ msgctxt "value config"
 msgid "无"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:100
+#: src/components/arknights/ValueConfigMenu.tsx:101
 msgctxt "value config"
 msgid "无人机：1 级贸易站，精 2 但书"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:98
+#: src/components/arknights/ValueConfigMenu.tsx:99
 msgctxt "value config"
 msgid "无人机：2 级贸易站，精 2 但书"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:94
+#: src/components/arknights/ValueConfigMenu.tsx:95
 msgctxt "value config"
 msgid "无人机：3 级贸易站"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:96
+#: src/components/arknights/ValueConfigMenu.tsx:97
 msgctxt "value config"
 msgid "无人机：3 级贸易站，精 2 龙舌兰、精 2 但书"
 msgstr ""
@@ -6212,22 +6212,22 @@ msgctxt "value config"
 msgid "物品"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:69
+#: src/components/arknights/ValueConfigMenu.tsx:70
 msgctxt "value config"
 msgid "精英材料 T1→T2"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:71
+#: src/components/arknights/ValueConfigMenu.tsx:72
 msgctxt "value config"
 msgid "精英材料 T2→T3"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:73
+#: src/components/arknights/ValueConfigMenu.tsx:74
 msgctxt "value config"
 msgid "精英材料 T3→T4"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:75
+#: src/components/arknights/ValueConfigMenu.tsx:76
 msgctxt "value config"
 msgid "精英材料 T4→T5"
 msgstr ""
@@ -6243,12 +6243,12 @@ msgid "自定义"
 msgstr ""
 
 #: src/components/arknights/ValueConfigMenu.tsx:321
-#: src/components/arknights/ValueConfigMenu.tsx:83
+#: src/components/arknights/ValueConfigMenu.tsx:84
 msgctxt "value config"
 msgid "芯片"
 msgstr ""
 
-#: src/components/arknights/ValueConfigMenu.tsx:85
+#: src/components/arknights/ValueConfigMenu.tsx:86
 msgctxt "value config"
 msgid "芯片组"
 msgstr ""
@@ -6284,37 +6284,37 @@ msgctxt "value config"
 msgid "龙门币系数"
 msgstr ""
 
-#: src/components/Value.tsx:39
+#: src/components/Value.tsx:40
 msgctxt "value type"
 msgid "(按 1 源石 = 135 AP)"
 msgstr ""
 
-#: src/components/Value.tsx:40
+#: src/components/Value.tsx:41
 msgctxt "value type"
 msgid "(按 648 元 = 185 源石)"
 msgstr ""
 
-#: src/components/Value.tsx:41
+#: src/components/Value.tsx:42
 msgctxt "value type"
 msgid "(按每小时回复 10 AP)"
 msgstr ""
 
-#: src/components/Value.tsx:33
+#: src/components/Value.tsx:34
 msgctxt "value type"
 msgid "人民币"
 msgstr ""
 
-#: src/components/Value.tsx:34
+#: src/components/Value.tsx:35
 msgctxt "value type"
 msgid "时间"
 msgstr ""
 
-#: src/components/Value.tsx:93
+#: src/components/Value.tsx:94
 msgctxt "value type"
 msgid "暂无价值"
 msgstr ""
 
-#: src/components/Value.tsx:32
+#: src/components/Value.tsx:33
 msgctxt "value type"
 msgid "源石"
 msgstr ""
