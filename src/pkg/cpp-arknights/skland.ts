@@ -25,6 +25,9 @@ export const SklandData = z.object({
         }),
       ),
       defaultEquipId: z.string(),
+      // 信赖（0–200）与获得时间（Unix 秒）。范围不在这里卡：不合常理的值由 rewriteCharacter 规整，不让整次导入失败
+      favorPercent: z.optional(z.number()),
+      gainTime: z.optional(z.number()),
     }),
   ),
   cultivate: z.optional(
@@ -295,6 +298,14 @@ export function mergeSklandData(
     for (const key of keys) {
       delete draft.current[key]
     }
+  }
+
+  // cultivate.characters 里没有这两样，两条分支都从 chars 读
+  for (const char of data.chars) {
+    const o = draft.current[ga.getRealCharacterKey(char.charId)]
+    if (!o) continue
+    if (char.favorPercent !== undefined) o.favorPercent = char.favorPercent
+    if (char.gainTime !== undefined) o.gainTime = char.gainTime
   }
 
   if (data.cultivate?.items) {
