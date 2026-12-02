@@ -4931,3 +4931,159 @@ section:first-child > .cpp-stages-wide-section {
 .cpp-recruit-more:hover {
   background: var(--cpp-tint-2);
 }
+
+/*
+ * MAA「库存保持」计划（MaaDepotPlan.tsx）：照着 MAA 的计划列表画，用户对着它在 MAA 里填。
+ * 宽度要 !important 才盖得过 App.css 的 width: unset；手机上照旧占满一屏
+ */
+.bp6-dialog.cpp-maa-depot-dialog {
+  width: 460px !important;
+}
+
+.cpp-maa-depot-callout {
+  margin-bottom: 12px;
+}
+
+.cpp-maa-depot-by-hand {
+  margin-bottom: 12px;
+}
+
+.cpp-maa-depot-by-hand > ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cpp-maa-depot-plans {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cpp-maa-depot-plan {
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--cpp-surface);
+  box-shadow: inset 0 0 0 1px rgb(var(--cpp-ink) / 0.15);
+}
+
+.cpp-maa-depot-plan-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 40px;
+  padding: 0 12px 0 16px;
+  border: 0;
+  border-radius: 4px 4px 0 0;
+  background: var(--cpp-tint-1);
+  box-shadow: inset 0 0 0 1px rgb(var(--cpp-ink) / 0.15);
+  color: var(--bp-typography-color-default-rest);
+  font: inherit;
+  font-size: 15px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.cpp-maa-depot-plan-header:hover {
+  background: var(--cpp-tint-2);
+}
+
+.cpp-maa-depot-plan-header[aria-expanded='false'] {
+  border-radius: 4px;
+}
+
+.cpp-maa-depot-plan-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cpp-maa-depot-plan-header > .bp6-text-muted {
+  flex: none;
+  font-size: 12px;
+}
+
+.cpp-maa-depot-plan-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+}
+
+.cpp-maa-depot-drop {
+  display: flex;
+  gap: 10px;
+}
+
+.cpp-maa-depot-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 38px;
+  padding: 0 10px 0 12px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--cpp-surface);
+  box-shadow: inset 0 0 0 1px rgb(var(--cpp-ink) / 0.18);
+  color: var(--bp-typography-color-default-rest);
+  font: inherit;
+  font-size: 15px;
+  text-align: left;
+  cursor: copy;
+}
+
+.cpp-maa-depot-field:hover {
+  box-shadow: inset 0 0 0 1px var(--bp-intent-primary-rest, #2d72d2);
+}
+
+.cpp-maa-depot-plan-header:focus-visible,
+.cpp-maa-depot-field:focus-visible {
+  outline: 2px solid var(--bp-intent-primary-rest, #2d72d2);
+  outline-offset: -2px;
+}
+
+.cpp-maa-depot-field > span:first-of-type {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cpp-maa-depot-field > .bp6-icon,
+.cpp-maa-depot-spin {
+  flex: none;
+  color: var(--bp-typography-color-muted);
+}
+
+.cpp-maa-depot-field > .cpp-item-icon {
+  flex: none;
+}
+
+.cpp-maa-depot-item {
+  flex: 1;
+  min-width: 0;
+}
+
+.cpp-maa-depot-target {
+  flex: none;
+  width: 128px;
+}
+
+.cpp-maa-depot-spin {
+  display: flex;
+  flex-direction: column;
+}
+
+.cpp-maa-depot-note {
+  font-size: 12px;
+}

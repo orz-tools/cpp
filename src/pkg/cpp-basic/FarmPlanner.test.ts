@@ -96,6 +96,28 @@ describe('FarmPlanner', () => {
     expect(second['battle:t2']).toBeCloseTo(26 / 3, 3)
   })
 
+  it('says what the stages have to bring once the formulas are counted', async () => {
+    const ga = adapter(
+      {
+        t1: { ap: 3, 'item:t1': 1 },
+        t2: { ap: 20, 'item:t2': 1 },
+        exp: { ap: 30, 'item:##EXP': 10000 },
+      },
+      [{ id: 'f', itemId: 't2', quantity: 1, costs: [{ itemId: 't1', quantity: 3 }], tags: [] } as unknown as Formula],
+      { '##EXP': { value: { book: 1000 }, indirectStage: [] } },
+    )
+    const planner = await FarmPlanner.create(ga, { forbiddenFormulaTags: [], forbiddenStageIds: [] })
+    planner.setRequirements({ t1: 2, t2: 5, '##EXP': 25000, spare: 1 })
+    planner.setQuantity({ t1: 4, t2: 1, book: 5, spare: 3 })
+    const result = await planner.run()
+    // t2 is made from t1 at 9 AP rather than farmed at 20: 4 syntheses take 12 t1 on top of the 2 required
+    expect(result['formula:f']).toBeCloseTo(4)
+    const needs = planner.battleNeeds(result)
+    expect(Object.keys(needs).sort()).toEqual(['##EXP', 't1'])
+    expect(needs.t1).toBeCloseTo(10)
+    expect(needs['##EXP']).toBeCloseTo(20000)
+  })
+
   it('rounds away the noise of the solve', async () => {
     vi.spyOn(Lpsolver, 'Solve').mockReturnValue({
       feasible: true,

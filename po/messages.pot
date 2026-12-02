@@ -102,8 +102,16 @@ msgstr ""
 msgid "Kengxxiao 解析的游戏数据"
 msgstr ""
 
+#: src/components/arknights/MaaDepotPlan.tsx:156
+msgid "MAA 无法前往的关卡"
+msgstr ""
+
 #: src/components/arknights/importHooks.ts:81
 msgid "MAA「干员识别」的截图识别结果只有精英化、等级和潜能，不含技能等级、专精和模组；这些保持导入前的值，请自行核对。"
+msgstr ""
+
+#: src/components/arknights/MaaDepotPlan.tsx:134
+msgid "MAA「库存保持」计划"
 msgstr ""
 
 #. %d$width, %d$height: pixels; %s: scale, e.g. 1.5
@@ -227,7 +235,7 @@ msgstr ""
 msgid "关卡"
 msgstr ""
 
-#: src/components/FarmList.tsx:233
+#: src/components/FarmList.tsx:240
 msgid "关卡产物显示为图标"
 msgstr ""
 
@@ -371,6 +379,10 @@ msgstr ""
 
 #: src/components/FarmFailure.tsx:66
 msgid "在 GitHub 上报告"
+msgstr ""
+
+#: src/components/arknights/MaaDepotPlan.tsx:140
+msgid "在 MAA「库存保持」里按顺序添加下面的计划，MAA 会在每一关刷到指定掉落物达到目标库存为止。点击关卡、掉落物或目标库存可以复制。"
 msgstr ""
 
 #: src/components/RetiredGame.tsx:187
@@ -534,6 +546,7 @@ msgstr[1] ""
 msgid "已复制，到旧版里粘贴就好。"
 msgstr ""
 
+#: src/components/arknights/MaaDepotPlan.tsx:60
 #: src/components/CharacterList.tsx:249
 msgid "已复制「%s」"
 msgstr ""
@@ -679,6 +692,10 @@ msgstr ""
 msgid "持有"
 msgstr ""
 
+#: src/components/arknights/MaaDepotPlan.tsx:191
+msgid "按 MAA「库存保持」计划的样子列出刷图规划"
+msgstr ""
+
 #: src/components/ConfigUi.tsx:209
 msgid "按关卡代号或名称筛选"
 msgstr ""
@@ -728,6 +745,7 @@ msgstr ""
 
 #: src/components/arknights/ExporterMenuItems.tsx:112
 #: src/components/arknights/ExporterMenuItems.tsx:39
+#: src/components/arknights/MaaDepotPlan.tsx:64
 #: src/components/CharacterList.tsx:255
 msgid "无法写入剪贴板"
 msgstr ""
@@ -784,11 +802,11 @@ msgstr ""
 msgid "显示页脚"
 msgstr ""
 
-#: src/components/FarmList.tsx:359
+#: src/components/FarmList.tsx:366
 msgid "暂不支持计算毕业合成"
 msgstr ""
 
-#: src/components/FarmList.tsx:429
+#: src/components/FarmList.tsx:436
 msgid "暂无可计算来源"
 msgstr ""
 
@@ -813,6 +831,10 @@ msgstr ""
 
 #: src/components/PhoneMore.tsx:47
 msgid "有新内容"
+msgstr ""
+
+#: src/components/arknights/MaaDepotPlan.tsx:151
+msgid "有的关卡不在 MAA 的关卡列表里，请先在「库存保持」的高级设置中勾选「手动输入关卡名」。"
 msgstr ""
 
 #: src/components/reloadGameData.ts:33
@@ -913,6 +935,10 @@ msgstr ""
 msgid "求解数据里有这次规划用到的材料需求和库存数量，没有档案名和干员信息。在 GitHub 上报告会公开这些内容。"
 msgstr ""
 
+#: src/components/arknights/MaaDepotPlan.tsx:117
+msgid "活动关卡：MAA 的关卡列表里有这一关才能刷，没有的话请自己刷。"
+msgstr ""
+
 #: src/components/RetiredGame.tsx:202
 #: src/components/UserDataManager.tsx:371
 msgid "清空"
@@ -949,6 +975,10 @@ msgstr ""
 #: src/components/arknights/Icons.tsx:93
 #: src/components/arknights/statusEditor/text.ts:32
 msgid "潜能 %d"
+msgstr ""
+
+#: src/components/arknights/MaaDepotPlan.tsx:51
+msgid "点击复制"
 msgstr ""
 
 #: src/components/NoPlan.tsx:19
@@ -1007,6 +1037,10 @@ msgstr ""
 msgid "目标"
 msgstr ""
 
+#: src/components/arknights/MaaDepotPlan.tsx:145
+msgid "目标库存是 Closure++ 里的现有数量加上按顺序刷完这一关时预计的掉落。请先让 Closure++ 里的库存和游戏一致，不要勾选「按库存达成率排序执行」；养成或合成用掉材料以后，请回来对照修改。"
+msgstr ""
+
 #: src/components/MessageBox.tsx:74
 msgid "确定"
 msgstr ""
@@ -1014,6 +1048,13 @@ msgstr ""
 #: src/components/arknights/ModuleMissionPanel.tsx:908
 msgid "等 %d 条"
 msgid_plural "等 %d 条"
+msgstr[0] ""
+msgstr[1] ""
+
+#. %d: number of runs the plan has for the stage
+#: src/components/arknights/MaaDepotPlan.tsx:89
+msgid "约 %d 次"
+msgid_plural "约 %d 次"
 msgstr[0] ""
 msgstr[1] ""
 
@@ -1066,6 +1107,10 @@ msgstr ""
 msgid "认不出这些干员，已跳过：%s。cpp 只认识简体中文名、西文代号和当前区服语言的名字；如果是新干员，可能游戏数据尚未更新。"
 msgstr ""
 
+#: src/components/arknights/MaaDepotPlan.tsx:158
+msgid "请先自己刷完这些关卡再运行 MAA，下面的目标库存已经算上了它们的掉落。"
+msgstr ""
+
 #: src/components/farmFailureIssue.ts:30
 msgid "请在下面粘贴求解数据（点「在 GitHub 上报告」时已复制）："
 msgstr ""
@@ -1086,7 +1131,7 @@ msgstr ""
 msgid "请检查网络连接/更换网络/使用「加速器」/切换线路。"
 msgstr ""
 
-#: src/components/FarmList.tsx:368
+#: src/components/FarmList.tsx:375
 msgid "请稍候"
 msgstr ""
 
@@ -1981,57 +2026,57 @@ msgctxt "arknights inventory page"
 msgid "养成材料"
 msgstr ""
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1395
+#: src/pkg/cpp-arknights/GameAdapter.ts:1402
 msgctxt "arknights item category"
 msgid "其他"
 msgstr ""
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1392
+#: src/pkg/cpp-arknights/GameAdapter.ts:1399
 msgctxt "arknights item category"
 msgid "双芯片"
 msgstr ""
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1391
+#: src/pkg/cpp-arknights/GameAdapter.ts:1398
 msgctxt "arknights item category"
 msgid "技能、模组和胶水"
 msgstr ""
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1390
+#: src/pkg/cpp-arknights/GameAdapter.ts:1397
 msgctxt "arknights item category"
 msgid "灰材料"
 msgstr ""
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1387
+#: src/pkg/cpp-arknights/GameAdapter.ts:1394
 msgctxt "arknights item category"
 msgid "紫材料"
 msgstr ""
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1389
+#: src/pkg/cpp-arknights/GameAdapter.ts:1396
 msgctxt "arknights item category"
 msgid "绿材料"
 msgstr ""
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1394
+#: src/pkg/cpp-arknights/GameAdapter.ts:1401
 msgctxt "arknights item category"
 msgid "芯片"
 msgstr ""
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1393
+#: src/pkg/cpp-arknights/GameAdapter.ts:1400
 msgctxt "arknights item category"
 msgid "芯片组"
 msgstr ""
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1388
+#: src/pkg/cpp-arknights/GameAdapter.ts:1395
 msgctxt "arknights item category"
 msgid "蓝材料"
 msgstr ""
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1386
+#: src/pkg/cpp-arknights/GameAdapter.ts:1393
 msgctxt "arknights item category"
 msgid "金材料"
 msgstr ""
 
-#: src/pkg/cpp-arknights/GameAdapter.ts:1385
+#: src/pkg/cpp-arknights/GameAdapter.ts:1392
 msgctxt "arknights item category"
 msgid "钱和经验"
 msgstr ""
@@ -2969,7 +3014,7 @@ msgctxt "error context"
 msgid "初始化失败"
 msgstr ""
 
-#: src/components/FarmList.tsx:260
+#: src/components/FarmList.tsx:267
 msgctxt "error context"
 msgid "刷本规划时遇到问题"
 msgstr ""

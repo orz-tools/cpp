@@ -113,14 +113,14 @@ export async function plan(cpp: Cpp<IGame>, farmLevel: FarmLevel) {
     level: Level,
     levelRequirements: Record<string, number>,
     previousResult?: PlanSolution,
-  ): Promise<{ solution: PlanSolution } | { failed: PlanFailed }> => {
+  ): Promise<{ solution: PlanSolution; planner: FarmPlanner<IGame> } | { failed: PlanFailed }> => {
     const planner = await FarmPlanner.create(ga, { forbiddenFormulaTags, forbiddenStageIds }, previousResult)
     planner.setRequirements(levelRequirements)
     planner.setQuantity(quantities)
     let outcome: FarmFailure['outcome']
     try {
       const solution = await planner.run()
-      if (solution.feasible) return { solution }
+      if (solution.feasible) return { solution, planner }
       outcome = { feasible: solution.feasible, bounded: solution.bounded, result: solution.result }
     } catch (e) {
       console.error(e)
@@ -189,12 +189,19 @@ export async function plan(cpp: Cpp<IGame>, farmLevel: FarmLevel) {
     consider: consider,
     stageRuns: sortBy((a) => -a.apCost, stageRuns),
     formulaUses,
+    /** What the stages have to bring of each item, as FarmPlanner.battleNeeds says */
+    battleNeeds: second.planner.battleNeeds(result),
+    /** The item quantities the plan starts from */
+    quantities,
     ap,
     unfeasibleItems: hasUnfeasibleItems ? unfeasibleItems : undefined,
     synthesisList: target === Level.Finished ? undefined : planSynthesisList(cpp, target, formulaUses),
     expired,
   }
 }
+
+/** A plan the solver found */
+export type FarmPlan = Exclude<Awaited<ReturnType<typeof plan>>, PlanFailed>
 
 const FarmLevelButton = memo(({ level, refresh }: { level: FarmLevel; refresh?: (level: FarmLevel) => any }) => {
   const cpp = useCpp()
@@ -245,7 +252,7 @@ export const FarmList = memo(() => {
   const farmLevel = useAtomValue(farmLevelAtom)
   const setErr = useSetAtom(ErrAtom)
   // The game component is fixed per page load, so every render calls the same hooks.
-  const { useFarmNotice = noFarmNotice } = useComponents()
+  const { useFarmNotice = noFarmNotice, FarmPlanActions } = useComponents()
   const notice = useFarmNotice()
   const blocked = notice != null
   const phone = usePhoneLayout()
@@ -279,6 +286,7 @@ export const FarmList = memo(() => {
   }, [blocked, refresh])
 
   const expired = response && response.expired()
+  const solved = response && !('failure' in response) && !blocked ? response : undefined
   useEffect(() => {
     if (expired && !blocked) {
       const i = setTimeout(refresh, 1000)
@@ -290,6 +298,7 @@ export const FarmList = memo(() => {
     <>
       <Navbar style={{ paddingLeft: '0.5em', paddingRight: '0.5em' }}>
         <Navbar.Group align={Alignment.RIGHT}>
+          {FarmPlanActions && solved && !synthesisPane ? <FarmPlanActions plan={solved} /> : null}
           {synthesisPane ? null : <DropsViewButton />}
           <Popover
             usePortal={true}
@@ -325,9 +334,7 @@ export const FarmList = memo(() => {
           />
         </Navbar.Group>
         <Navbar.Group align={Alignment.LEFT}>
-          {response && !('failure' in response) && !blocked ? (
-            <ValueTag value={response.ap} intent={'primary'} />
-          ) : null}
+          {solved ? <ValueTag value={solved.ap} intent={'primary'} /> : null}
         </Navbar.Group>
       </Navbar>
       <div

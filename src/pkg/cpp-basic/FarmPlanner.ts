@@ -197,6 +197,34 @@ export class FarmPlanner<G extends IGame> {
     return result
   }
 
+  /**
+   * What the stages of a solution from run() have to bring of each item once its formulas are counted: the
+   * requirement, less the quantity at hand, plus what the formulas consume, less what they make. Keyed by item as the
+   * model has it, with EXP items folded into their virtual item; items that need nothing from a stage are left out.
+   */
+  public battleNeeds(solution: Awaited<ReturnType<FarmPlanner<G>['run']>>): Record<string, number> {
+    const needs: Record<string, number> = {}
+    for (const [key, c] of Object.entries(this.model.constraints)) {
+      if (!key.startsWith('item:') || typeof c !== 'object' || c === null || typeof c.min !== 'number') continue
+      needs[key.slice('item:'.length)] = c.min
+    }
+    for (const [name, row] of Object.entries(this.model.variables)) {
+      if (!name.startsWith('formula:')) continue
+      const times = solution[name as FarmModelSolutionVar]
+      if (typeof times !== 'number' || !times) continue
+      for (const [key, quantity] of Object.entries(row!)) {
+        if (!key.startsWith('item:') || !quantity) continue
+        const item = key.slice('item:'.length)
+        needs[item] = (needs[item] ?? 0) - quantity * times
+      }
+    }
+    for (const [item, need] of Object.entries(needs)) {
+      // The formulas are on roundSolution's 1e-4 grid, so less than that is what the rounding left over
+      if (!(need > 1e-4)) delete needs[item]
+    }
+    return needs
+  }
+
   /** The model as run() hands it to the solver, once run() has been called */
   public getModel(): Model {
     return this.model

@@ -4,6 +4,7 @@ import { BlobFlavour } from '../pkg/blobcache'
 import { FieldContext, ICharacter, IGameAdapter, Querier, Task } from '../pkg/cpp-basic'
 import type { UserData } from '../pkg/cpp-core/UserData'
 import { PSTR } from '../pkg/gt'
+import type { FarmPlan } from './FarmList'
 import type { ImportFormat } from './Importer'
 import type { PeekKind } from './peek'
 import type { RosterImagePainter, RosterToggleValues } from './rosterImage/scene'
@@ -98,6 +99,8 @@ export interface IGameComponent {
   useImportFormats?: () => ImportFormat[]
   /** A hook: what the 刷图 area shows in place of a plan when the game cannot plan; null plans as usual */
   useFarmNotice?: () => React.ReactNode
+  /** 刷图区标题栏右边最前面的按钮，按这次的规划画；规划失败或还没有规划时不画 */
+  FarmPlanActions?: React.FC<{ plan: FarmPlan }>
   /** hook：导入结果对话框按导入前后的用户数据加的页，按数组顺序 */
   useImportDiffTabs?: (before: UserData<any>, after: UserData<any>) => ImportDiffTab[]
   extraFields?: Record<

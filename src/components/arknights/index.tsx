@@ -9,6 +9,7 @@ import { ConfigMenuItems } from './ConfigMenuItems'
 import { useDropDataNotice } from './DropDataMissing'
 import { ExporterMenuItems } from './ExporterMenuItems'
 import { ImporterMenuItems } from './ImporterMenuItems'
+import { FarmPlanActions } from './MaaDepotPlan'
 import { moduleMissionsPanel } from './ModuleMissionPanel'
 import { moduleMissionsSection } from './ModuleMissionSection'
 import { QuickFilterBuilder } from './QuickFilterBuilder'
@@ -47,6 +48,7 @@ export const ArknightsComponents: IGameComponent = {
   ConfigMenuItems,
   useImportFormats: useArknightsImportFormats,
   useFarmNotice: useDropDataNotice,
+  FarmPlanActions,
   useImportDiffTabs: useSkinImportDiffTabs,
   style,
   extraFields: extraFields,

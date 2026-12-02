@@ -1274,7 +1274,7 @@ export class ArknightsAdapter implements IGameAdapter<Arknights> {
 
       let stage = map.get(stageId)
       if (!stage) {
-        stage = new ArknightsStageInfo(this, stageInfo)
+        stage = new ArknightsStageInfo(this, stageInfo, isRetro)
         map.set(stageId, stage)
         this.stageInfo[stageId] = stage
 
@@ -1311,10 +1311,12 @@ const diffGroupName = {
   EASY: lpstr(() => gt.pgettext('arknights stage difficulty', '剧情')),
 } as Record<string, PSTR>
 
-class ArknightsStageInfo extends BasicStageInfo {
+export class ArknightsStageInfo extends BasicStageInfo {
   public constructor(
     ga: ArknightsAdapter,
     private excel: ArknightsKengxxiao['exStage']['stages'][''],
+    /** 常驻化的活动关（企鹅物流的 _perm），活动结束以后仍然开放 */
+    public readonly permanent = false,
   ) {
     super(ga)
   }
@@ -1330,6 +1332,11 @@ class ArknightsStageInfo extends BasicStageInfo {
 
   public get code(): string {
     return `${(diffGroupName[this.excel.diffGroup] || '').toString()}${this.excel.code ?? ''}`
+  }
+
+  /** 关卡表的 diffGroup：主线第 9 至 14 章分难度的关卡是 NORMAL、TOUGH 或 EASY，别的关卡多是 NONE */
+  public get diffGroup(): string {
+    return this.excel.diffGroup
   }
 
   public get name(): string {
