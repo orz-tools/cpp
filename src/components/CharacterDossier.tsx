@@ -77,7 +77,7 @@ const DossierTabs = memo(
   }: {
     character: ICharacter
     sections: DossierSection[]
-    frameRef: RefObject<HTMLDivElement>
+    frameRef: RefObject<HTMLDivElement | null>
   }) => {
     const { section } = useAtomValue(dossierPrefsAtom)
     const setPrefs = useSetAtom(dossierPrefsAtom)
