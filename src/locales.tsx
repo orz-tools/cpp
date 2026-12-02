@@ -1,4 +1,4 @@
-import { Button, Icon, Menu, MenuDivider, MenuItem, PopoverNext, Tag } from '@blueprintjs/core'
+import { Button, Menu, MenuDivider, MenuItem, PopoverNext, Tag } from '@blueprintjs/core'
 import { CSSProperties, Fragment, ReactNode, memo, useSyncExternalStore } from 'react'
 import { networkAdvice } from './components/Err'
 import { PSTRs } from './components/LineBreaks'
@@ -101,15 +101,7 @@ const localeMenuStyle: CSSProperties = { maxWidth: '300px' }
 export const LocaleButton = memo(() => {
   return (
     <PopoverNext {...minimalPopover} content={<LocaleMenu style={localeMenuStyle} />} placement="bottom-end">
-      <Button
-        icon={
-          <>
-            <Icon icon={'translate'} />
-          </>
-        }
-        variant="minimal"
-        endIcon={'chevron-down'}
-      >
+      <Button icon="translate" variant="minimal" endIcon={'chevron-down'}>
         <Tag minimal style={{ fontFamily: 'monospace' }} className="cpp-very-compact">
           {currentLocale}
         </Tag>

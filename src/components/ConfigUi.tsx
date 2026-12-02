@@ -2,7 +2,6 @@ import {
   Button,
   Checkbox,
   H5,
-  Icon,
   InputGroup,
   Menu,
   MenuDivider,
@@ -337,15 +336,7 @@ export const RegionButton = memo(() => {
 
   return (
     <PopoverNext {...minimalPopover} content={<RegionMenu style={regionMenuStyle} />} placement="bottom-end">
-      <Button
-        icon={
-          <>
-            <Icon icon={'globe'} />
-          </>
-        }
-        variant="minimal"
-        endIcon={'chevron-down'}
-      >
+      <Button icon="globe" variant="minimal" endIcon={'chevron-down'}>
         {currentRegion?.short ? (
           <Tag minimal style={{ fontFamily: 'monospace' }} className="cpp-very-compact">
             {currentRegion.short}
