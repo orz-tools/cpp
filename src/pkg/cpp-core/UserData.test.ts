@@ -424,6 +424,18 @@ describe('UserDataAtomHolder', () => {
     expect(adapter.rewriteCharacters).toHaveBeenCalled()
   })
 
+  it('keeps the status keys the adapter allows beyond the empty status, and drops any other', () => {
+    const { store, baseAtom, atoms, adapter } = env()
+    adapter.optionalStatusKeys = ['note']
+    store.set(atoms.currentCharacter('char_1'), (d: any) => {
+      d.elite = 1
+      d.level = 30
+      d.note = 'x'
+      d.junk = 1
+    })
+    expect(store.get(baseAtom)!.current.char_1).toEqual({ elite: 1, level: 30, note: 'x' })
+  })
+
   it('writes goal character status and registers it in goalOrder', () => {
     const { store, baseAtom, atoms } = env()
     store.set(atoms.goalCharacter('char_2'), (d) => {

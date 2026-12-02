@@ -73,7 +73,8 @@ function buildAtoms<G extends IGame>(
   const { dataAtom } = tx
 
   const doRewrite = (charId: string, data: Draft<UserData<G>>) => {
-    const emptyKeys = Object.keys(ga.getUserDataAdapter().getFrozenEmptyCharacterStatus())
+    const uda = ga.getUserDataAdapter()
+    const emptyKeys = [...Object.keys(uda.getFrozenEmptyCharacterStatus()), ...(uda.optionalStatusKeys ?? [])]
 
     if (data.current[charId]) {
       Object.keys(data.current[charId]).forEach((x) => {

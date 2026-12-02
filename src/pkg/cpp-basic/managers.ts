@@ -98,6 +98,8 @@ export type CharacterStatusDraft<G extends IGame> = G['characterStatus'] extends
 export interface IUserDataAdapter<G extends IGame> {
   getAllCharacterIds(): string[]
   getFrozenEmptyCharacterStatus(): G['characterStatus']
+  /** 状态里可以有、空状态里没有的键：没有值时就是没有这个键。其余不在空状态里的键，写状态时会被删掉 */
+  readonly optionalStatusKeys?: readonly string[]
   finishedCharacterStatus(charId: string, current: G['characterStatus']): G['characterStatus']
   rewriteCharacters(
     charId: string,

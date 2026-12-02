@@ -1,7 +1,7 @@
 import deepEqual from 'deep-equal'
 import { Draft } from 'immer'
 import stringify from 'json-stringify-deterministic'
-import { omit, sum } from 'ramda'
+import { omit, pick, sum } from 'ramda'
 import { IUserDataAdapter, Task } from '../cpp-basic'
 import { orderGroups } from '../cpp-basic/groupOrder'
 import { gt } from '../gt'
@@ -13,6 +13,8 @@ import {
   ArknightsCharacterStatus,
   ArknightsCharacterTaskType,
 } from './types'
+
+const unplannedOptionalKeys = ['favorPercent', 'gainTime'] as const
 
 const emptyCharacterStatus = Object.freeze<ArknightsCharacterStatus>({
   elite: 0,
@@ -62,10 +64,14 @@ export class ArknightsUserDataAdapter implements IUserDataAdapter<Arknights> {
     return emptyCharacterStatus
   }
 
-  // Potential takes no materials, has no goal of its own and is not drawn in the dialog's rows: a change in it alone
-  // would be a blank row, one for nearly every operator when 森空岛 fills it into data saved before it existed.
+  // Not in the empty status: an unknown value has to stay told apart from 0 trust, and a missing key is that.
+  public readonly optionalStatusKeys = unplannedOptionalKeys
+
+  // Potential, trust and the time obtained take no materials, have no goal of their own and are not drawn in the
+  // dialog's rows: a change in them alone would be a blank row, one for nearly every operator when 森空岛 first fills
+  // them in.
   public statusForImportDiff(status: ArknightsCharacterStatus) {
-    return omit(['potentialRank'], status)
+    return omit(['potentialRank', ...unplannedOptionalKeys], status)
   }
 
   public isManuallyTask(task: Task<Arknights>) {
@@ -351,9 +357,10 @@ export class ArknightsUserDataAdapter implements IUserDataAdapter<Arknights> {
   public finishedCharacterStatus(charId: string, current: ArknightsCharacterStatus): ArknightsCharacterStatus {
     const char = this.dataManager.data.characters[charId]
     return {
-      // Not trainable with materials, so "finished" keeps whatever potential the character has.
+      // Not trainable with materials, so "finished" keeps whatever potential, trust and time obtained the character has.
       // Spread rather than assigned: an undefined key would break deep-equal against data saved before potential existed.
       ...('potentialRank' in current ? { potentialRank: current.potentialRank } : {}),
+      ...pick(unplannedOptionalKeys, current),
       elite: char.maxElite,
       level: char.maxLevels[char.maxElite],
       skillLevel: char.skills.length > 0 ? 7 : 1,
@@ -379,12 +386,25 @@ export class ArknightsUserDataAdapter implements IUserDataAdapter<Arknights> {
       status.skillMaster = {}
       status.modLevel = {}
       status.potentialRank = 0
+      delete status.favorPercent
+      delete status.gainTime
       return
     }
 
     status.potentialRank = parseInt(String(status.potentialRank))
     if (!isFinite(status.potentialRank) || status.potentialRank < 0) status.potentialRank = 0
     if (status.potentialRank > 5) status.potentialRank = 5
+
+    if ('favorPercent' in status) {
+      const trust = Math.round(Number(status.favorPercent))
+      if (Number.isFinite(trust)) status.favorPercent = Math.min(Math.max(trust, 0), 200)
+      else delete status.favorPercent
+    }
+    if ('gainTime' in status) {
+      const time = Math.floor(Number(status.gainTime))
+      if (Number.isFinite(time) && time > 0) status.gainTime = time
+      else delete status.gainTime
+    }
 
     if (status.elite > char.maxElite) {
       status.elite = char.maxElite
@@ -444,8 +464,12 @@ export class ArknightsUserDataAdapter implements IUserDataAdapter<Arknights> {
     const char = this.dataManager.data.characters[charId]
 
     // Potential costs tokens, not materials, so it has no goal of its own; mirroring it keeps
-    // current and goal deep-equal when nothing else is planned.
+    // current and goal deep-equal when nothing else is planned. Trust and the time obtained likewise.
     goal.potentialRank = current.potentialRank
+    for (const key of unplannedOptionalKeys) {
+      if (key in current) goal[key] = current[key]
+      else delete goal[key]
+    }
 
     if (goal.elite < current.elite) {
       goal.elite = current.elite

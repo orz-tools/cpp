@@ -36,6 +36,10 @@ export interface ArknightsCharacterStatus {
   modLevel: Record<string, number>
   // 0-5, as the game's potentialRank; the UI shows it as 1-6. Data saved before it existed lacks the key.
   potentialRank?: number
+  // 0-200, the game's trust percent. Absent while unknown: imports other than 森空岛 do not carry it.
+  favorPercent?: number
+  // When the operator was obtained, in Unix seconds. Absent while unknown, as favorPercent.
+  gainTime?: number
 }
 
 export type ArknightsCharacterTaskType =

@@ -615,6 +615,50 @@ describe('ArknightsUserDataAdapter', () => {
       adapter.rewriteCharacter('char_1', s)
       expect(s).toMatchObject({ elite: 1, level: 1 })
     })
+
+    it('forgets trust and the time obtained of a character not held', () => {
+      const s = { ...st(0, 0), favorPercent: 200, gainTime: 1663255936 }
+      makeAdapter().rewriteCharacter('char_1', s)
+      expect(s).not.toHaveProperty('favorPercent')
+      expect(s).not.toHaveProperty('gainTime')
+    })
+
+    it.each([
+      [250, 200],
+      [-3, 0],
+      [99.6, 100],
+      [150, 150],
+    ])('brings trust %d into 0–200 as %d', (input, output) => {
+      const s = { ...st(1, 40), favorPercent: input }
+      makeAdapter().rewriteCharacter('char_1', s)
+      expect(s.favorPercent).toBe(output)
+    })
+
+    it('forgets a trust that is no number', () => {
+      for (const favorPercent of [NaN, Infinity, 'x' as unknown as number]) {
+        const s = { ...st(1, 40), favorPercent }
+        makeAdapter().rewriteCharacter('char_1', s)
+        expect(s).not.toHaveProperty('favorPercent')
+      }
+    })
+
+    it('keeps the whole seconds of the time obtained, and forgets one that is not after 1970', () => {
+      const s = { ...st(1, 40), gainTime: 1663255936.7 }
+      makeAdapter().rewriteCharacter('char_1', s)
+      expect(s.gainTime).toBe(1663255936)
+      for (const gainTime of [0, -1, NaN]) {
+        const t = { ...st(1, 40), gainTime }
+        makeAdapter().rewriteCharacter('char_1', t)
+        expect(t).not.toHaveProperty('gainTime')
+      }
+    })
+
+    it('adds neither key to a status without them', () => {
+      const s = st(1, 40)
+      makeAdapter().rewriteCharacter('char_1', s)
+      expect(s).not.toHaveProperty('favorPercent')
+      expect(s).not.toHaveProperty('gainTime')
+    })
   })
 
   describe('rewriteGoal / rewriteCharacters', () => {
@@ -649,6 +693,24 @@ describe('ArknightsUserDataAdapter', () => {
       expect(g).toBeUndefined()
     })
 
+    it('drops a goal that differs only in trust and the time obtained, which it mirrors', () => {
+      const adapter = makeAdapter()
+      const current = { ...st(1, 50), favorPercent: 120, gainTime: 1663255936 }
+      const goal = { ...st(1, 10), favorPercent: 30, gainTime: 1 }
+      const [c, g] = adapter.rewriteCharacters('char_1', current, goal)
+      expect(c).toBe(current)
+      expect(g).toBeUndefined()
+    })
+
+    it('takes trust and the time obtained off a goal when the current status has none', () => {
+      const adapter = makeAdapter()
+      const current = st(1, 50)
+      const goal = { ...st(2, 10), favorPercent: 30, gainTime: 1663255936 }
+      adapter.rewriteGoal('char_1', current, goal)
+      expect(goal).not.toHaveProperty('favorPercent')
+      expect(goal).not.toHaveProperty('gainTime')
+    })
+
     it('drops the current status of absent characters', () => {
       const adapter = makeAdapter()
       const current = st(0, 0)
@@ -666,6 +728,22 @@ describe('ArknightsUserDataAdapter', () => {
       ...finished,
       potentialRank: 2,
     })
+  })
+
+  it('keeps trust and the time obtained in the finished status, without adding them where there are none', () => {
+    const finished = makeAdapter().finishedCharacterStatus('char_1', {
+      ...st(1, 40),
+      favorPercent: 150,
+      gainTime: 1663255936,
+    })
+    expect(finished).toMatchObject({ favorPercent: 150, gainTime: 1663255936 })
+    const without = makeAdapter().finishedCharacterStatus('char_1', st(1, 40))
+    expect(without).not.toHaveProperty('favorPercent')
+    expect(without).not.toHaveProperty('gainTime')
+  })
+
+  it('lets a status carry trust and the time obtained', () => {
+    expect(makeAdapter().optionalStatusKeys).toEqual(['favorPercent', 'gainTime'])
   })
 
   describe('completeTask', () => {
