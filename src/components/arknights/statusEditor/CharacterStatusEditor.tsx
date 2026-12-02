@@ -12,10 +12,12 @@ import { ModSection } from './ModSection'
 import { PotentialSection } from './PotentialSection'
 import { SkillSection } from './SkillSection'
 import { SurveyBar, surveyContainer } from './SurveyBar'
+import { TrustSection } from './TrustSection'
 import { EditorContext, EditorContextValue } from './context'
 
 /**
- * One operator's current status or goal: elite and level, skills, modules and, in the current status, potential.
+ * One operator's current status or goal: elite and level, skills, modules and, in the current status, potential,
+ * trust and the date obtained.
  * The list's popovers and the dossier's 练度 page both render it; the dossier passes embedded.
  */
 export const CharacterStatusEditor = memo(
@@ -81,6 +83,7 @@ export const CharacterStatusEditor = memo(
               <SkillSection />
               <ModSection />
               {!isGoal && showPotential ? <PotentialSection /> : null}
+              {!isGoal ? <TrustSection /> : null}
             </>
           )}
         </div>
